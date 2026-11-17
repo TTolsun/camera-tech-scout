@@ -11,42 +11,20 @@
       "maxRepositories": 12,
       "repositoriesListed": 48,
       "repositoriesSelected": [
-        "raspberrypi/libpisp",
-        "raspberrypi/libcamera"
+        "raspberrypi/libcamera",
+        "raspberrypi/libpisp"
       ],
       "listingAvailable": true,
       "selectedDetails": [
         {
-          "fullName": "raspberrypi/libpisp",
-          "status": "partial",
-          "statusDetail": "incremental file scan over 4 changed paths",
-          "scanMode": "incremental",
-          "headSha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
-          "lastScannedSha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
-          "lastScanTime": "2026-11-10T01:07:33.515438+00:00",
-          "filesScanned": 2,
-          "evidenceCount": 19,
-          "candidateCount": 0,
-          "topics": [
-            "camera-driver",
-            "isp",
-            "memory-buffer"
-          ],
-          "topicLabels": [
-            "Camera Driver 계층",
-            "ISP 처리",
-            "Buffer 및 메모리 관리"
-          ]
-        },
-        {
           "fullName": "raspberrypi/libcamera",
           "status": "partial",
-          "statusDetail": "incremental file scan over 113 changed paths",
+          "statusDetail": "incremental file scan over 5 changed paths",
           "scanMode": "incremental",
-          "headSha": "9fe1678b8ad5fbae875942b55b58ade23014194c",
-          "lastScannedSha": "9fe1678b8ad5fbae875942b55b58ade23014194c",
-          "lastScanTime": "2026-11-10T01:07:27.382102+00:00",
-          "filesScanned": 100,
+          "headSha": "670581c2f85fed5b4596bc19275748a7b8316579",
+          "lastScannedSha": "670581c2f85fed5b4596bc19275748a7b8316579",
+          "lastScanTime": "2026-11-17T01:28:55.582957+00:00",
+          "filesScanned": 5,
           "evidenceCount": 403,
           "candidateCount": 0,
           "topics": [
@@ -68,6 +46,28 @@
             "Camera Pipeline",
             "Computational Photography",
             "디버깅 및 프로파일링"
+          ]
+        },
+        {
+          "fullName": "raspberrypi/libpisp",
+          "status": "partial",
+          "statusDetail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
+          "scanMode": "incremental",
+          "headSha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
+          "lastScannedSha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
+          "lastScanTime": "2026-11-17T01:29:00.431607+00:00",
+          "filesScanned": 0,
+          "evidenceCount": 19,
+          "candidateCount": 0,
+          "topics": [
+            "camera-driver",
+            "isp",
+            "memory-buffer"
+          ],
+          "topicLabels": [
+            "Camera Driver 계층",
+            "ISP 처리",
+            "Buffer 및 메모리 관리"
           ]
         }
       ]
@@ -95,9 +95,9 @@
       "scanMode": "incremental",
       "headSha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "lastScannedSha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "lastScanTime": "2026-11-10T01:06:22.901682+00:00",
+      "lastScanTime": "2026-11-17T01:28:35.023414+00:00",
       "filesScanned": 0,
-      "evidenceCount": 63,
+      "evidenceCount": 64,
       "candidateCount": 0,
       "topics": [
         "3a",
@@ -131,19 +131,19 @@
       ],
       "notes": "Raspberry Pi downstream of the libcamera framework.",
       "description": "",
-      "stars": 491,
+      "stars": 490,
       "language": "C++",
       "defaultBranch": "main",
       "analysisBranch": "HEAD",
-      "pushedAt": "2026-11-09T12:21:54Z",
+      "pushedAt": "2026-11-12T15:50:59Z",
       "archived": false,
       "status": "partial",
-      "statusDetail": "incremental file scan over 113 changed paths",
+      "statusDetail": "incremental file scan over 5 changed paths",
       "scanMode": "incremental",
-      "headSha": "9fe1678b8ad5fbae875942b55b58ade23014194c",
-      "lastScannedSha": "9fe1678b8ad5fbae875942b55b58ade23014194c",
-      "lastScanTime": "2026-11-10T01:07:27.382102+00:00",
-      "filesScanned": 100,
+      "headSha": "670581c2f85fed5b4596bc19275748a7b8316579",
+      "lastScannedSha": "670581c2f85fed5b4596bc19275748a7b8316579",
+      "lastScanTime": "2026-11-17T01:28:55.582957+00:00",
+      "filesScanned": 5,
       "evidenceCount": 403,
       "candidateCount": 0,
       "topics": [
@@ -184,12 +184,12 @@
       "pushedAt": "2026-11-09T14:02:55Z",
       "archived": false,
       "status": "partial",
-      "statusDetail": "incremental file scan over 4 changed paths",
+      "statusDetail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
       "scanMode": "incremental",
       "headSha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
       "lastScannedSha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
-      "lastScanTime": "2026-11-10T01:07:33.515438+00:00",
-      "filesScanned": 2,
+      "lastScanTime": "2026-11-17T01:29:00.431607+00:00",
+      "filesScanned": 0,
       "evidenceCount": 19,
       "candidateCount": 0,
       "topics": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T01:07:34.068314+00:00",
+  "generatedAt": "2026-11-17T01:29:01.138961+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,16 +7,16 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-11-10T01:07:33.515438+00:00",
-  "evidenceCount": 485,
+  "lastScanTime": "2026-11-17T01:29:00.431607+00:00",
+  "evidenceCount": 486,
   "candidateCount": 40,
   "counts": {
     "new": 0,
-    "strengthened": 3,
+    "strengthened": 0,
     "weakened": 0,
-    "updated": 4,
+    "updated": 1,
     "needsVerification": 0,
-    "unchanged": 33,
+    "unchanged": 39,
     "patent": 29,
     "paper": 3,
     "patentAndPaper": 8,
@@ -37,7 +37,7 @@
     {
       "kind": "issue",
       "label": "Issue",
-      "count": 36
+      "count": 37
     },
     {
       "kind": "doc",
@@ -99,7 +99,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-09T08:33:59+01:00",
+      "lastUpdatedAt": "2026-11-03T09:43:51Z",
       "firstSeenAt": "2026-03-23T14:59:14Z"
     },
     {
@@ -140,7 +140,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-09T08:33:59+01:00",
+      "lastUpdatedAt": "2026-11-03T09:43:51Z",
       "firstSeenAt": "2026-03-23T14:59:14Z"
     },
     {
@@ -181,7 +181,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-08-05T15:09:22+01:00",
+      "lastUpdatedAt": "2026-11-03T09:43:51Z",
       "firstSeenAt": "2024-12-13T05:20:18Z"
     },
     {
@@ -263,7 +263,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-09T08:33:59+01:00",
+      "lastUpdatedAt": "2026-11-03T09:43:51Z",
       "firstSeenAt": "2024-07-18T14:37:27+08:00"
     },
     {
@@ -345,7 +345,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-09T08:33:59+01:00",
+      "lastUpdatedAt": "2026-11-03T09:43:51Z",
       "firstSeenAt": "2026-03-23T14:59:14Z"
     },
     {
@@ -386,7 +386,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-09T08:33:59+01:00",
+      "lastUpdatedAt": "2026-11-03T09:43:51Z",
       "firstSeenAt": "2026-03-23T14:59:14Z"
     }
   ],
@@ -408,7 +408,7 @@
     {
       "technology": "camera-driver",
       "technologyLabel": "Camera Driver 계층",
-      "evidenceCount": 162,
+      "evidenceCount": 163,
       "candidateCount": 7,
       "newCandidates": 0
     },

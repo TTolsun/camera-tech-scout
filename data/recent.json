@@ -1,78 +1,37 @@
 {
   "changedCandidates": [
     {
-      "id": "cand_a67cd25afe8a",
-      "slug": "3a-prediction",
-      "title": "3A 제어: 프레임 정합성 결함 대응을 위한 예측",
+      "id": "cand_3b51353652cc",
+      "slug": "camera-driver-resilience",
+      "title": "Camera Driver 계층: 작성자가 직접 기록한 한계 대응을 위한 watchdog 복구",
       "type": "patent",
       "typeLabel": "Patent 후보",
-      "status": "STRENGTHENED",
-      "statusLabel": "근거 강화",
+      "status": "UPDATED",
+      "statusLabel": "내용 변경",
       "verdict": "accepted_with_reservations",
       "verdictLabel": "유보 조건부 통과",
-      "topic": "3a",
-      "topicLabel": "3A 제어",
-      "mechanismFamily": "prediction",
-      "mechanismLabel": "예측 기반 추정",
-      "summary": "3A 제어 영역의 코드가 예측 기법을 구현하고 있습니다. 그리고 해당 Repository는 프레임 정합성 결함 문제를 스스로 보고하고 있습니다.",
+      "topic": "camera-driver",
+      "topicLabel": "Camera Driver 계층",
+      "mechanismFamily": "resilience",
+      "mechanismLabel": "점진적 성능 저하 대응",
+      "summary": "Camera Driver 계층 영역의 코드가 watchdog 복구 기법을 구현하고 있습니다. 그리고 해당 Repository는 작성자가 직접 기록한 한계 문제를 스스로 보고하고 있습니다.",
       "repositories": [
-        "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
+        "raspberrypi/libcamera",
+        "raspberrypi/libpisp",
+        "intel/ipu6-camera-hal"
       ],
-      "evidenceCount": 13,
+      "evidenceCount": 12,
       "scores": {
         "evidence_strength": {
           "value": 96.0,
           "label": "증거 강도"
         },
         "patent_potential": {
-          "value": 51.0,
+          "value": 46.2,
           "label": "Patent 가능성"
         },
         "paper_potential": {
-          "value": 20.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 69.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-11-01T07:25:30Z",
-      "firstSeenAt": "2024-12-13T05:20:18Z",
-      "statusReason": "증거가 12건에서 13건으로 늘었습니다."
-    },
-    {
-      "id": "cand_025b396adab4",
-      "slug": "3a-calibration",
-      "title": "3A 제어: 확장성 한계 대응을 위한 보간",
-      "type": "patent",
-      "typeLabel": "Patent 후보",
-      "status": "STRENGTHENED",
-      "statusLabel": "근거 강화",
-      "verdict": "accepted_with_reservations",
-      "verdictLabel": "유보 조건부 통과",
-      "topic": "3a",
-      "topicLabel": "3A 제어",
-      "mechanismFamily": "calibration",
-      "mechanismLabel": "캘리브레이션과 보정",
-      "summary": "3A 제어 영역의 코드가 보간 기법을 구현하고 있습니다. 그리고 해당 Repository는 확장성 한계 문제를 스스로 보고하고 있습니다.",
-      "repositories": [
-        "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 62,
-      "scores": {
-        "evidence_strength": {
-          "value": 100.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 47.4,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 36.0,
+          "value": 0.0,
           "label": "Paper 가능성"
         },
         "novelty_confidence": {
@@ -80,218 +39,74 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-30T15:59:41Z",
-      "firstSeenAt": "2024-12-13T05:20:18Z",
-      "statusReason": "증거가 59건에서 62건으로 늘었습니다."
-    },
-    {
-      "id": "cand_f833520f1126",
-      "slug": "isp-scheduling-mechanism",
-      "title": "ISP 처리: 프레임 정합성 결함 대응을 위한 처리율 제한",
-      "type": "paper",
-      "typeLabel": "Paper 후보",
-      "status": "UPDATED",
-      "statusLabel": "내용 변경",
-      "verdict": "accepted_with_reservations",
-      "verdictLabel": "유보 조건부 통과",
-      "topic": "isp",
-      "topicLabel": "ISP 처리",
-      "mechanismFamily": "scheduling-mechanism",
-      "mechanismLabel": "Deadline 인식 스케줄링",
-      "summary": "ISP 처리 영역의 코드가 처리율 제한 기법을 구현하고 있습니다. 그리고 해당 Repository는 프레임 정합성 결함 문제를 스스로 보고하고 있습니다.",
-      "repositories": [
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 9,
-      "scores": {
-        "evidence_strength": {
-          "value": 84.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 38.6,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 48.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 59.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
-      "firstSeenAt": "2025-04-25T07:43:16Z",
+      "lastUpdatedAt": "2026-11-14T15:28:48Z",
+      "firstSeenAt": "2024-03-28T14:40:33Z",
       "statusReason": "증거 수는 같지만 서술 내용이 바뀌었습니다."
-    },
-    {
-      "id": "cand_cecaedf99b18",
-      "slug": "isp-adaptive-control",
-      "title": "ISP 처리: 프레임 정합성 결함 대응을 위한 적응 제어",
-      "type": "paper",
-      "typeLabel": "Paper 후보",
-      "status": "UPDATED",
-      "statusLabel": "내용 변경",
-      "verdict": "accepted_with_reservations",
-      "verdictLabel": "유보 조건부 통과",
-      "topic": "isp",
-      "topicLabel": "ISP 처리",
-      "mechanismFamily": "adaptive-control",
-      "mechanismLabel": "적응 제어",
-      "summary": "ISP 처리 영역의 코드가 적응 제어 기법을 구현하고 있습니다. 그리고 해당 Repository는 프레임 정합성 결함 문제를 스스로 보고하고 있습니다.",
-      "repositories": [
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 10,
-      "scores": {
-        "evidence_strength": {
-          "value": 86.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 41.0,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 48.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 69.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
-      "firstSeenAt": "2025-04-25T07:43:16Z",
-      "statusReason": "증거 수는 같지만 서술 내용이 바뀌었습니다."
-    },
-    {
-      "id": "cand_7abe84b2aa19",
-      "slug": "isp-synchronization-mechanism",
-      "title": "ISP 처리: 프레임 정합성 결함 대응을 위한 시퀀스 번호 부여",
-      "type": "patent",
-      "typeLabel": "Patent 후보",
-      "status": "UPDATED",
-      "statusLabel": "내용 변경",
-      "verdict": "accepted_with_reservations",
-      "verdictLabel": "유보 조건부 통과",
-      "topic": "isp",
-      "topicLabel": "ISP 처리",
-      "mechanismFamily": "synchronization-mechanism",
-      "mechanismLabel": "타이밍 동기화",
-      "summary": "ISP 처리 영역의 코드가 시퀀스 번호 부여 기법을 구현하고 있습니다. 그리고 해당 Repository는 프레임 정합성 결함 문제를 스스로 보고하고 있습니다.",
-      "repositories": [
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 17,
-      "scores": {
-        "evidence_strength": {
-          "value": 100.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 51.0,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 36.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 69.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
-      "firstSeenAt": "2025-04-25T07:43:16Z",
-      "statusReason": "증거 수는 같지만 서술 내용이 바뀌었습니다."
-    },
-    {
-      "id": "cand_845fcf870209",
-      "slug": "isp-partitioning",
-      "title": "ISP 처리: 프레임 정합성 결함 대응을 위한 accelerator 오프로딩",
-      "type": "patent+paper",
-      "typeLabel": "Patent + Paper 후보",
-      "status": "UPDATED",
-      "statusLabel": "내용 변경",
-      "verdict": "accepted_with_reservations",
-      "verdictLabel": "유보 조건부 통과",
-      "topic": "isp",
-      "topicLabel": "ISP 처리",
-      "mechanismFamily": "partitioning",
-      "mechanismLabel": "작업 분할",
-      "summary": "ISP 처리 영역의 코드가 accelerator 오프로딩 기법을 구현하고 있습니다. 그리고 해당 Repository는 프레임 정합성 결함 문제를 스스로 보고하고 있습니다.",
-      "repositories": [
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 10,
-      "scores": {
-        "evidence_strength": {
-          "value": 100.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 47.4,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 48.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 59.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
-      "firstSeenAt": "2025-04-25T07:43:16Z",
-      "statusReason": "증거 수는 같지만 서술 내용이 바뀌었습니다."
-    },
-    {
-      "id": "cand_9fe09ed8a807",
-      "slug": "isp-calibration",
-      "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 보간",
-      "type": "patent+paper",
-      "typeLabel": "Patent + Paper 후보",
-      "status": "STRENGTHENED",
-      "statusLabel": "근거 강화",
-      "verdict": "accepted",
-      "verdictLabel": "통과",
-      "topic": "isp",
-      "topicLabel": "ISP 처리",
-      "mechanismFamily": "calibration",
-      "mechanismLabel": "캘리브레이션과 보정",
-      "summary": "ISP 처리 영역의 코드가 보간 기법을 구현하고 있습니다. 그리고 해당 Repository는 작성자가 직접 기록한 한계 문제를 스스로 보고하고 있습니다. 주변 서술에는 180 MHz라는 측정값이 함께 기재되어 있습니다.",
-      "repositories": [
-        "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 76,
-      "scores": {
-        "evidence_strength": {
-          "value": 100.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 57.4,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 48.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 59.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
-      "firstSeenAt": "2024-06-14T08:13:05Z",
-      "statusReason": "증거가 69건에서 76건으로 늘었습니다."
     }
   ],
   "recentEvidence": [
+    {
+      "id": "ev_f01dec7e16ed",
+      "org": "intel",
+      "repo": "ipu6-camera-hal",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #189",
+      "title": "IPU6 HAL: OV2740 (ipu6ep) fails on mainline kernel 7.0 — sensor XML lookup and placeholder substitution broken",
+      "snippet": "inline that link is immutable and already enabled. ## Workaround that works Copy `ov2740-uf.xml` to `ov2740-uf-1.xml` a",
+      "url": "https://github.com/intel/ipu6-camera-hal/issues/189",
+      "observed_at": "2026-11-14T15:28:48Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "v4l2",
+          "family": "camera-driver",
+          "weight": 2.6,
+          "context": ", `gstreamer1.0-icamera` `0~git202608180512.7517af7`, `v4l2-relayd` `0.1.2` - PSYS from `linux-main-modules-ipu6-7"
+        },
+        {
+          "kind": "domain",
+          "term": "profil",
+          "family": "debug-profiling",
+          "weight": 2.2,
+          "context": "d (in order) 1. **Wrong sensor file name.** `libcamhal_profile.xml` lists `ov2740-uf-1`, and the HAL then opens `sens"
+        },
+        {
+          "kind": "problem",
+          "term": "workaround",
+          "family": "known-limitation",
+          "weight": 2.4,
+          "context": "inline that link is immutable and already enabled. ## Workaround that works Copy `ov2740-uf.xml` to `ov2740-uf-1.xml` a"
+        }
+      ],
+      "repository": "intel/ipu6-camera-hal",
+      "kindLabel": "Issue",
+      "location": "intel/ipu6-camera-hal / Issue #189",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "v4l2",
+            "profil"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "workaround"
+          ]
+        }
+      ]
+    },
     {
       "id": "ev_62094f253695",
       "org": "raspberrypi",
@@ -5455,84 +5270,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "ev_4380ba149329",
-      "org": "raspberrypi",
-      "repo": "libcamera",
-      "kind": "code",
-      "path": "src/ipa/rkisp1/algorithms/lsc.cpp",
-      "symbol": "LensShadingCorrection::prepare",
-      "symbol_kind": "function",
-      "line_start": 205,
-      "line_end": 245,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function LensShadingCorrection::prepare",
-      "snippet": "\\copydoc libcamera::ipa::Algorithm::prepare",
-      "url": "https://github.com/raspberrypi/libcamera/blob/c682979b50695b93526adb1e66db33743484b63b/src/ipa/rkisp1/algorithms/lsc.cpp#L205-L245",
-      "observed_at": "2026-09-18T11:10:50+02:00",
-      "first_seen_commit": "6ebe4fdbe8237fc9c3391445173387ac84662bb6",
-      "first_seen_at": "2026-09-18T11:10:50+02:00",
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "lens shading",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "void LensShadingCorrection::prepare([[maybe_unused]] IPAContext &context,"
-        },
-        {
-          "kind": "domain",
-          "term": "ipa",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "\\copydoc libcamera::ipa::Algorithm::prepare"
-        },
-        {
-          "kind": "domain",
-          "term": "awb",
-          "family": "3a",
-          "weight": 3.2,
-          "context": "RkISP1Params *params) { uint32_t ct = frameContext.awb.colourTemperature; unsigned int quantizedCt = quantiz"
-        },
-        {
-          "kind": "domain",
-          "term": "lsc",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "Check if we can skip the update. */ if (!frameContext.lsc.update) { if (!frameContext.lsc.enabled) return;"
-        },
-        {
-          "kind": "mechanism",
-          "term": "interpolat",
-          "family": "calibration",
-          "weight": 3.4,
-          "context": "setParameters(*config); copyTable(*config, lscAlgo_.interpolateComponents(quantizedCt)); lastAppliedCt_ = ct; lastAppliedQuan"
-        }
-      ],
-      "repository": "raspberrypi/libcamera",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libcamera / src/ipa/rkisp1/algorithms/lsc.cpp / LensShadingCorrection::prepare / L205-L245",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "lens shading",
-            "ipa",
-            "awb",
-            "lsc"
-          ]
-        },
-        {
-          "kind": "mechanism",
-          "label": "메커니즘",
-          "terms": [
-            "interpolat"
-          ]
-        }
-      ]
     }
   ],
   "technologyChanges": [
@@ -5553,7 +5290,7 @@
     {
       "technology": "camera-driver",
       "technologyLabel": "Camera Driver 계층",
-      "evidenceCount": 162,
+      "evidenceCount": 163,
       "candidateCount": 7,
       "newCandidates": 0
     },

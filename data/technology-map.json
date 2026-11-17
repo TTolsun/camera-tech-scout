@@ -129,8 +129,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 130,
-      "weight": 421.2,
+      "evidenceCount": 131,
+      "weight": 423.8,
       "crossRepository": true,
       "technologyLabel": "Camera Driver 계층",
       "problemLabels": [
@@ -193,7 +193,7 @@
         {
           "id": "cand_3b51353652cc",
           "slug": "camera-driver-resilience",
-          "title": "Camera Driver 계층: 타이밍 편차 대응을 위한 watchdog 복구",
+          "title": "Camera Driver 계층: 작성자가 직접 기록한 한계 대응을 위한 watchdog 복구",
           "type": "patent"
         }
       ]
@@ -718,6 +718,7 @@
       ],
       "problems": [
         "correctness",
+        "known-limitation",
         "quality-defect",
         "timing"
       ],
@@ -729,12 +730,13 @@
         "prediction",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 14,
-      "weight": 30.8,
+      "evidenceCount": 15,
+      "weight": 33.0,
       "crossRepository": true,
       "technologyLabel": "디버깅 및 프로파일링",
       "problemLabels": [
         "프레임 정합성 결함",
+        "작성자가 직접 기록한 한계",
         "화질 결함",
         "타이밍 편차"
       ],
@@ -932,8 +934,8 @@
         "id": "org_24a62c6c065e",
         "type": "organization",
         "label": "intel",
-        "weight": 12.6,
-        "evidenceCount": 63,
+        "weight": 12.8,
+        "evidenceCount": 64,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -1034,8 +1036,8 @@
         "id": "rep_fc1020ab433f",
         "type": "repository",
         "label": "intel/ipu6-camera-hal",
-        "weight": 31.5,
-        "evidenceCount": 63,
+        "weight": 32.0,
+        "evidenceCount": 64,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -1531,8 +1533,8 @@
         "id": "com_db134b3d839d",
         "type": "component",
         "label": "(repository level)",
-        "weight": 10.0,
-        "evidenceCount": 10,
+        "weight": 11.0,
+        "evidenceCount": 11,
         "evidenceIds": [
           "ev_154e1f622091",
           "ev_15a35fc4107c",
@@ -1543,7 +1545,8 @@
           "ev_f6e3d27ed0f1",
           "ev_0e1b2868b92e",
           "ev_6c75b84c756e",
-          "ev_57ba28d9bc76"
+          "ev_57ba28d9bc76",
+          "ev_f01dec7e16ed"
         ],
         "meta": {
           "repository": "intel/ipu6-camera-hal"
@@ -2296,8 +2299,8 @@
         "id": "tec_4a0b8741c76e",
         "type": "technology",
         "label": "camera-driver",
-        "weight": 421.2,
-        "evidenceCount": 130,
+        "weight": 423.8,
+        "evidenceCount": 131,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -2321,6 +2324,7 @@
           "ev_24fc32802ae6",
           "ev_3d3af88c6511",
           "ev_0e1b2868b92e",
+          "ev_f01dec7e16ed",
           "ev_674f01781504",
           "ev_6427a4096a55",
           "ev_7a6238cdf021",
@@ -2337,8 +2341,7 @@
           "ev_7587692848af",
           "ev_3ee887004535",
           "ev_9e48b27b64c7",
-          "ev_cd974554036c",
-          "ev_19eb34ba2f38"
+          "ev_cd974554036c"
         ],
         "meta": {}
       },
@@ -2716,8 +2719,8 @@
         "id": "tec_4d5da716b921",
         "type": "technology",
         "label": "debug-profiling",
-        "weight": 30.8,
-        "evidenceCount": 14,
+        "weight": 33.0,
+        "evidenceCount": 15,
         "evidenceIds": [
           "ev_2ced31ed3348",
           "ev_ff800acecbf6",
@@ -2727,6 +2730,7 @@
           "ev_964852de7251",
           "ev_9525cda1c3df",
           "ev_f173a708238c",
+          "ev_f01dec7e16ed",
           "ev_8ab83f0c3257",
           "ev_9e48b27b64c7",
           "ev_2a2f5174ff80",
@@ -2813,8 +2817,8 @@
         "id": "pro_3cfb6c512875",
         "type": "problem",
         "label": "known-limitation",
-        "weight": 237.6,
-        "evidenceCount": 98,
+        "weight": 240.0,
+        "evidenceCount": 99,
         "evidenceIds": [
           "ev_96bf68e94531",
           "ev_3a1a97c6c78b",
@@ -2826,6 +2830,7 @@
           "ev_816f00fa24d8",
           "ev_262bb2242057",
           "ev_24fc32802ae6",
+          "ev_f01dec7e16ed",
           "ev_6427a4096a55",
           "ev_344f4e9cc4be",
           "ev_5269b98389ca",
@@ -2854,8 +2859,7 @@
           "ev_7f3753fb2ba5",
           "ev_78e66a0e388b",
           "ev_409a4cad9d6c",
-          "ev_0dcfbca21928",
-          "ev_1d05c6dd44c4"
+          "ev_0dcfbca21928"
         ],
         "meta": {}
       },
@@ -3705,7 +3709,7 @@
       {
         "id": "can_11dab03bb91e",
         "type": "candidate",
-        "label": "Camera Driver 계층: 타이밍 편차 대응을 위한 watchdog 복구",
+        "label": "Camera Driver 계층: 작성자가 직접 기록한 한계 대응을 위한 watchdog 복구",
         "weight": 46.2,
         "evidenceCount": 0,
         "evidenceIds": [],
@@ -3773,8 +3777,8 @@
         "source": "org_24a62c6c065e",
         "target": "rep_fc1020ab433f",
         "type": "owns",
-        "weight": 63.0,
-        "evidenceCount": 63
+        "weight": 64.0,
+        "evidenceCount": 64
       },
       {
         "source": "rep_fc1020ab433f",
@@ -4368,15 +4372,15 @@
         "source": "rep_fc1020ab433f",
         "target": "com_db134b3d839d",
         "type": "contains",
-        "weight": 10.0,
-        "evidenceCount": 10
+        "weight": 11.0,
+        "evidenceCount": 11
       },
       {
         "source": "com_db134b3d839d",
         "target": "tec_4a0b8741c76e",
         "type": "implements",
-        "weight": 26.0,
-        "evidenceCount": 6
+        "weight": 28.6,
+        "evidenceCount": 7
       },
       {
         "source": "com_db134b3d839d",
@@ -4452,15 +4456,15 @@
         "source": "com_db134b3d839d",
         "target": "pro_3cfb6c512875",
         "type": "reports",
-        "weight": 2.4,
-        "evidenceCount": 1
+        "weight": 4.8,
+        "evidenceCount": 2
       },
       {
         "source": "com_db134b3d839d",
         "target": "tec_4d5da716b921",
         "type": "implements",
-        "weight": 2.2,
-        "evidenceCount": 1
+        "weight": 4.4,
+        "evidenceCount": 2
       },
       {
         "source": "com_db134b3d839d",
@@ -8257,8 +8261,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 130,
-      "weight": 421.2,
+      "evidenceCount": 131,
+      "weight": 423.8,
       "crossRepository": true,
       "technologyLabel": "Camera Driver 계층",
       "problemLabels": [
@@ -8321,7 +8325,7 @@
         {
           "id": "cand_3b51353652cc",
           "slug": "camera-driver-resilience",
-          "title": "Camera Driver 계층: 타이밍 편차 대응을 위한 watchdog 복구",
+          "title": "Camera Driver 계층: 작성자가 직접 기록한 한계 대응을 위한 watchdog 복구",
           "type": "patent"
         }
       ]
@@ -8846,6 +8850,7 @@
       ],
       "problems": [
         "correctness",
+        "known-limitation",
         "quality-defect",
         "timing"
       ],
@@ -8857,12 +8862,13 @@
         "prediction",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 14,
-      "weight": 30.8,
+      "evidenceCount": 15,
+      "weight": 33.0,
       "crossRepository": true,
       "technologyLabel": "디버깅 및 프로파일링",
       "problemLabels": [
         "프레임 정합성 결함",
+        "작성자가 직접 기록한 한계",
         "화질 결함",
         "타이밍 편차"
       ],

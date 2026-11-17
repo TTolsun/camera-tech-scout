@@ -4452,6 +4452,68 @@
       ]
     },
     {
+      "id": "ev_f01dec7e16ed",
+      "org": "intel",
+      "repo": "ipu6-camera-hal",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #189",
+      "title": "IPU6 HAL: OV2740 (ipu6ep) fails on mainline kernel 7.0 — sensor XML lookup and placeholder substitution broken",
+      "snippet": "inline that link is immutable and already enabled. ## Workaround that works Copy `ov2740-uf.xml` to `ov2740-uf-1.xml` a",
+      "url": "https://github.com/intel/ipu6-camera-hal/issues/189",
+      "observed_at": "2026-11-14T15:28:48Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "v4l2",
+          "family": "camera-driver",
+          "weight": 2.6,
+          "context": ", `gstreamer1.0-icamera` `0~git202608180512.7517af7`, `v4l2-relayd` `0.1.2` - PSYS from `linux-main-modules-ipu6-7"
+        },
+        {
+          "kind": "domain",
+          "term": "profil",
+          "family": "debug-profiling",
+          "weight": 2.2,
+          "context": "d (in order) 1. **Wrong sensor file name.** `libcamhal_profile.xml` lists `ov2740-uf-1`, and the HAL then opens `sens"
+        },
+        {
+          "kind": "problem",
+          "term": "workaround",
+          "family": "known-limitation",
+          "weight": 2.4,
+          "context": "inline that link is immutable and already enabled. ## Workaround that works Copy `ov2740-uf.xml` to `ov2740-uf-1.xml` a"
+        }
+      ],
+      "repository": "intel/ipu6-camera-hal",
+      "kindLabel": "Issue",
+      "location": "intel/ipu6-camera-hal / Issue #189",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "v4l2",
+            "profil"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "workaround"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_80ed53b793be",
       "org": "raspberrypi",
       "repo": "libcamera",
@@ -35671,10 +35733,10 @@
     }
   ],
   "counts": {
-    "total": 485,
+    "total": 486,
     "byKind": {
       "code": 336,
-      "issue": 36,
+      "issue": 37,
       "commit": 78,
       "pull_request": 13,
       "doc": 18,
@@ -35682,7 +35744,7 @@
       "release": 1
     },
     "byRepository": {
-      "intel/ipu6-camera-hal": 63,
+      "intel/ipu6-camera-hal": 64,
       "raspberrypi/libcamera": 403,
       "raspberrypi/libpisp": 19
     }
