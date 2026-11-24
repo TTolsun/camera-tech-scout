@@ -34564,6 +34564,288 @@
       ]
     },
     {
+      "id": "ev_592e06474e22",
+      "org": "raspberrypi",
+      "repo": "libcamera",
+      "kind": "pull_request",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "PR #370",
+      "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
+      "snippet": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu",
+      "url": "https://github.com/raspberrypi/libcamera/pull/370",
+      "observed_at": "2026-11-22T11:29:17Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline() Reported"
+        },
+        {
+          "kind": "domain",
+          "term": "latency",
+          "family": "performance",
+          "weight": 2.6,
+          "context": ", which then waits for the one after it — one frame of latency, gained for good, on every occurrence. Each waiting j"
+        },
+        {
+          "kind": "domain",
+          "term": "camera manager",
+          "family": "camera-framework",
+          "weight": 2.6,
+          "context": "If other threads open and close descriptors while the camera manager starts, the config node can end up with the highest of"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "four consecutive frames (a gap of 100 to 133 ms at 30 fps) stops the camera for good. ### Fix Test the job tha"
+        },
+        {
+          "kind": "domain",
+          "term": "request completion",
+          "family": "camera-pipeline",
+          "weight": 2.8,
+          "context": "e and queues them again a given time later; latency is request completion time minus `SensorTimestamp`. | Requests held back |"
+        },
+        {
+          "kind": "domain",
+          "term": "sensor mode",
+          "family": "sensor-control",
+          "weight": 3.0,
+          "context": "rder in 26,763). With a busy Back End instead (640x480 sensor mode at 200 fps, 3840x2160 output), the camera with the con"
+        },
+        {
+          "kind": "problem",
+          "term": "timeout",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "y runs while buffers are queued on it, so the frontend timeout does not fire and the camera stays in the running stat"
+        },
+        {
+          "kind": "problem",
+          "term": "out of order",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "0581c2 with this change (48 trials, no frame delivered out of order in 26,763). With a busy Back End instead (640x480 sens"
+        },
+        {
+          "kind": "mechanism",
+          "term": "watchdog",
+          "family": "resilience",
+          "weight": 3.2,
+          "context": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu"
+        },
+        {
+          "kind": "evaluation",
+          "term": "reproduc",
+          "family": "experiment",
+          "weight": 3.0,
+          "context": "in #369, which has the full analysis and a standalone reproducer. ### Problem `tryRunPipeline()` asks `cfeJobComplete"
+        }
+      ],
+      "repository": "raspberrypi/libcamera",
+      "kindLabel": "Pull Request",
+      "location": "raspberrypi/libcamera / PR #370",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "latency",
+            "camera manager",
+            "fps",
+            "request completion",
+            "sensor mode"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "timeout",
+            "out of order"
+          ]
+        },
+        {
+          "kind": "mechanism",
+          "label": "메커니즘",
+          "terms": [
+            "watchdog"
+          ]
+        },
+        {
+          "kind": "evaluation",
+          "label": "평가",
+          "terms": [
+            "reproduc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_6fdb0461287c",
+      "org": "raspberrypi",
+      "repo": "libcamera",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #369",
+      "title": "rpi/pisp: a camera stops delivering frames for good, with nothing logged, when a frame's CFE config buffer is dequeued last",
+      "snippet": "s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu",
+      "url": "https://github.com/raspberrypi/libcamera/issues/369",
+      "observed_at": "2026-11-22T10:58:18Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "rpi/pisp: a camera stops delivering frames for good, with nothi"
+        },
+        {
+          "kind": "domain",
+          "term": "pipeline handler",
+          "family": "camera-framework",
+          "weight": 2.6,
+          "context": "mera brings the frames back. The cause is in the PiSP pipeline handler. The check that decides whether a CFE job may be run l"
+        },
+        {
+          "kind": "domain",
+          "term": "camera manager",
+          "family": "camera-framework",
+          "weight": 2.6,
+          "context": "se what makes it susceptible does not change while the camera manager lives. - Shortly before the stall the latency of that"
+        },
+        {
+          "kind": "domain",
+          "term": "latency",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "e camera manager lives. - Shortly before the stall the latency of that camera typically grows in steps of exactly one"
+        },
+        {
+          "kind": "domain",
+          "term": "dispatch",
+          "family": "scheduling",
+          "weight": 3.0,
+          "context": "ecome ready at essentially the same time, and the poll dispatcher services ready descriptors in ascending numerical orde"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "ive frames arrive with nothing queued is enough. At 30 fps that gap is only 100 to 133 ms. An application that is"
+        },
+        {
+          "kind": "domain",
+          "term": "frame rate",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "uests back costs the affected camera about 40 % of its frame rate and some 20 ms of latency, again with no change for th"
+        },
+        {
+          "kind": "problem",
+          "term": "timeout",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "vering frames permanently. No error, no warning and no timeout is reported by libcamera, the camera stays in the Runn"
+        },
+        {
+          "kind": "problem",
+          "term": "stall",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "e while the camera manager lives. - Shortly before the stall the latency of that camera typically grows in steps of"
+        },
+        {
+          "kind": "mechanism",
+          "term": "watchdog",
+          "family": "resilience",
+          "weight": 3.2,
+          "context": "s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu"
+        },
+        {
+          "kind": "effect",
+          "term": "lower",
+          "family": "reduction",
+          "weight": 2.6,
+          "context": "last when another thread of the same process closes a lower-numbered descriptor between the opening of the config"
+        },
+        {
+          "kind": "evaluation",
+          "term": "reproduc",
+          "family": "experiment",
+          "weight": 3.0,
+          "context": "xie), kernel 6.18.50+rpt-rpi-2712, two IMX219 modules. Reproduced with the stock libcamera 0.7.2+rpt20261009-1 packages"
+        }
+      ],
+      "repository": "raspberrypi/libcamera",
+      "kindLabel": "Issue",
+      "location": "raspberrypi/libcamera / Issue #369",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "pipeline handler",
+            "camera manager",
+            "latency",
+            "dispatch",
+            "fps",
+            "frame rate"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "timeout",
+            "stall"
+          ]
+        },
+        {
+          "kind": "mechanism",
+          "label": "메커니즘",
+          "terms": [
+            "watchdog"
+          ]
+        },
+        {
+          "kind": "effect",
+          "label": "효과",
+          "terms": [
+            "lower"
+          ]
+        },
+        {
+          "kind": "evaluation",
+          "label": "평가",
+          "terms": [
+            "reproduc"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_3b8607c3ed91",
       "org": "raspberrypi",
       "repo": "libpisp",
@@ -35733,19 +36015,19 @@
     }
   ],
   "counts": {
-    "total": 486,
+    "total": 488,
     "byKind": {
       "code": 336,
-      "issue": 37,
+      "issue": 38,
       "commit": 78,
-      "pull_request": 13,
+      "pull_request": 14,
       "doc": 18,
       "config": 3,
       "release": 1
     },
     "byRepository": {
       "intel/ipu6-camera-hal": 64,
-      "raspberrypi/libcamera": 403,
+      "raspberrypi/libcamera": 405,
       "raspberrypi/libpisp": 19
     }
   }

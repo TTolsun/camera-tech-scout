@@ -27,8 +27,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 269,
-      "weight": 1449.0,
+      "evidenceCount": 271,
+      "weight": 1455.0,
       "crossRepository": true,
       "technologyLabel": "ISP 처리",
       "problemLabels": [
@@ -91,7 +91,7 @@
         {
           "id": "cand_8024ee726221",
           "slug": "isp-resilience",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로",
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
           "type": "patent"
         },
         {
@@ -298,8 +298,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 84,
-      "weight": 317.2,
+      "evidenceCount": 86,
+      "weight": 325.0,
       "crossRepository": true,
       "technologyLabel": "Camera Framework",
       "problemLabels": [
@@ -350,8 +350,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 63,
-      "weight": 309.0,
+      "evidenceCount": 64,
+      "weight": 312.0,
       "crossRepository": true,
       "technologyLabel": "Sensor 제어",
       "problemLabels": [
@@ -416,8 +416,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 43,
-      "weight": 132.6,
+      "evidenceCount": 45,
+      "weight": 145.6,
       "crossRepository": true,
       "technologyLabel": "카메라 성능",
       "problemLabels": [
@@ -628,6 +628,44 @@
       ]
     },
     {
+      "technology": "scheduling",
+      "repositories": [
+        "intel/ipu6-camera-hal",
+        "raspberrypi/libcamera"
+      ],
+      "problems": [
+        "correctness",
+        "known-limitation",
+        "timing"
+      ],
+      "mechanisms": [
+        "calibration",
+        "partitioning",
+        "prediction",
+        "resilience",
+        "state-machine",
+        "synchronization-mechanism"
+      ],
+      "evidenceCount": 20,
+      "weight": 75.0,
+      "crossRepository": true,
+      "technologyLabel": "Pipeline 스케줄링",
+      "problemLabels": [
+        "프레임 정합성 결함",
+        "작성자가 직접 기록한 한계",
+        "타이밍 편차"
+      ],
+      "mechanismLabels": [
+        "캘리브레이션과 보정",
+        "작업 분할",
+        "예측 기반 추정",
+        "점진적 성능 저하 대응",
+        "명시적 상태 기계 제어",
+        "타이밍 동기화"
+      ],
+      "candidates": []
+    },
+    {
       "technology": "camera-hal",
       "repositories": [
         "intel/ipu6-camera-hal",
@@ -671,44 +709,6 @@
           "type": "patent"
         }
       ]
-    },
-    {
-      "technology": "scheduling",
-      "repositories": [
-        "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
-      ],
-      "problems": [
-        "correctness",
-        "known-limitation",
-        "timing"
-      ],
-      "mechanisms": [
-        "calibration",
-        "partitioning",
-        "prediction",
-        "resilience",
-        "state-machine",
-        "synchronization-mechanism"
-      ],
-      "evidenceCount": 19,
-      "weight": 72.0,
-      "crossRepository": true,
-      "technologyLabel": "Pipeline 스케줄링",
-      "problemLabels": [
-        "프레임 정합성 결함",
-        "작성자가 직접 기록한 한계",
-        "타이밍 편차"
-      ],
-      "mechanismLabels": [
-        "캘리브레이션과 보정",
-        "작업 분할",
-        "예측 기반 추정",
-        "점진적 성능 저하 대응",
-        "명시적 상태 기계 제어",
-        "타이밍 동기화"
-      ],
-      "candidates": []
     },
     {
       "technology": "debug-profiling",
@@ -811,11 +811,12 @@
         "arbitration",
         "calibration",
         "prediction",
+        "resilience",
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 11,
-      "weight": 33.6,
+      "evidenceCount": 12,
+      "weight": 36.4,
       "crossRepository": true,
       "technologyLabel": "Camera Pipeline",
       "problemLabels": [
@@ -828,6 +829,7 @@
         "자원 중재",
         "캘리브레이션과 보정",
         "예측 기반 추정",
+        "점진적 성능 저하 대응",
         "명시적 상태 기계 제어",
         "타이밍 동기화"
       ],
@@ -884,8 +886,8 @@
         "id": "org_0a28693c6218",
         "type": "organization",
         "label": "raspberrypi",
-        "weight": 84.4,
-        "evidenceCount": 422,
+        "weight": 84.8,
+        "evidenceCount": 424,
         "evidenceIds": [
           "ev_80ed53b793be",
           "ev_674f01781504",
@@ -984,8 +986,8 @@
         "id": "rep_7944c02b0969",
         "type": "repository",
         "label": "raspberrypi/libcamera",
-        "weight": 201.5,
-        "evidenceCount": 403,
+        "weight": 202.5,
+        "evidenceCount": 405,
         "evidenceIds": [
           "ev_80ed53b793be",
           "ev_674f01781504",
@@ -1220,6 +1222,57 @@
         }
       },
       {
+        "id": "com_8ee491f156d2",
+        "type": "component",
+        "label": "(repository level)",
+        "weight": 39.0,
+        "evidenceCount": 39,
+        "evidenceIds": [
+          "ev_7bd1058e4cb1",
+          "ev_2ae1f5fd18e0",
+          "ev_fadc0b920c3b",
+          "ev_e5bf50fc59ed",
+          "ev_c9fb625f5c63",
+          "ev_2c1f80500eec",
+          "ev_028f64dcc1d9",
+          "ev_4a2c9d2a6d34",
+          "ev_9ba365eef730",
+          "ev_8b036124ec24",
+          "ev_afe88ad85887",
+          "ev_916e97b08a13",
+          "ev_4fde2efbd889",
+          "ev_efeca92f2c76",
+          "ev_8a5f40f87a4c",
+          "ev_5f9ee1b3ed63",
+          "ev_cec396f46186",
+          "ev_150e836be998",
+          "ev_e203d77a59c0",
+          "ev_7f3753fb2ba5",
+          "ev_78e66a0e388b",
+          "ev_a947a1fd2dec",
+          "ev_409a4cad9d6c",
+          "ev_dd5c29903733",
+          "ev_0dcfbca21928",
+          "ev_d060283532f1",
+          "ev_5877ba833dd0",
+          "ev_e3a732a172d2",
+          "ev_c414117e5c46",
+          "ev_74d9d5c84f41",
+          "ev_c7f0796197e1",
+          "ev_bd3da7ef9f7f",
+          "ev_876fe59020c2",
+          "ev_194506306769",
+          "ev_c9cf064b0aab",
+          "ev_a764e14a9075",
+          "ev_2b42f7a6225c",
+          "ev_592e06474e22",
+          "ev_6fdb0461287c"
+        ],
+        "meta": {
+          "repository": "raspberrypi/libcamera"
+        }
+      },
+      {
         "id": "com_df625c4f15b8",
         "type": "component",
         "label": "linux",
@@ -1263,55 +1316,6 @@
           "ev_495f978e5a57",
           "ev_e2f10db86ca9",
           "ev_3ee74a2877f4"
-        ],
-        "meta": {
-          "repository": "raspberrypi/libcamera"
-        }
-      },
-      {
-        "id": "com_8ee491f156d2",
-        "type": "component",
-        "label": "(repository level)",
-        "weight": 37.0,
-        "evidenceCount": 37,
-        "evidenceIds": [
-          "ev_7bd1058e4cb1",
-          "ev_2ae1f5fd18e0",
-          "ev_fadc0b920c3b",
-          "ev_e5bf50fc59ed",
-          "ev_c9fb625f5c63",
-          "ev_2c1f80500eec",
-          "ev_028f64dcc1d9",
-          "ev_4a2c9d2a6d34",
-          "ev_9ba365eef730",
-          "ev_8b036124ec24",
-          "ev_afe88ad85887",
-          "ev_916e97b08a13",
-          "ev_4fde2efbd889",
-          "ev_efeca92f2c76",
-          "ev_8a5f40f87a4c",
-          "ev_5f9ee1b3ed63",
-          "ev_cec396f46186",
-          "ev_150e836be998",
-          "ev_e203d77a59c0",
-          "ev_7f3753fb2ba5",
-          "ev_78e66a0e388b",
-          "ev_a947a1fd2dec",
-          "ev_409a4cad9d6c",
-          "ev_dd5c29903733",
-          "ev_0dcfbca21928",
-          "ev_d060283532f1",
-          "ev_5877ba833dd0",
-          "ev_e3a732a172d2",
-          "ev_c414117e5c46",
-          "ev_74d9d5c84f41",
-          "ev_c7f0796197e1",
-          "ev_bd3da7ef9f7f",
-          "ev_876fe59020c2",
-          "ev_194506306769",
-          "ev_c9cf064b0aab",
-          "ev_a764e14a9075",
-          "ev_2b42f7a6225c"
         ],
         "meta": {
           "repository": "raspberrypi/libcamera"
@@ -2199,8 +2203,8 @@
         "id": "tec_7082c50ec651",
         "type": "technology",
         "label": "isp",
-        "weight": 1449.0,
-        "evidenceCount": 269,
+        "weight": 1455.0,
+        "evidenceCount": 271,
         "evidenceIds": [
           "ev_1950c340a8e9",
           "ev_3d9223cbcb1e",
@@ -2349,8 +2353,8 @@
         "id": "tec_b57cc6131571",
         "type": "technology",
         "label": "camera-framework",
-        "weight": 317.2,
-        "evidenceCount": 84,
+        "weight": 325.0,
+        "evidenceCount": 86,
         "evidenceIds": [
           "ev_10be601cc844",
           "ev_afaeca41ba84",
@@ -2399,8 +2403,8 @@
         "id": "tec_859bbf8c3fda",
         "type": "technology",
         "label": "sensor-control",
-        "weight": 309.0,
-        "evidenceCount": 63,
+        "weight": 312.0,
+        "evidenceCount": 64,
         "evidenceIds": [
           "ev_38ffda84c456",
           "ev_ca9100d095bd",
@@ -2449,8 +2453,8 @@
         "id": "tec_e73eb10d40b8",
         "type": "technology",
         "label": "performance",
-        "weight": 132.6,
-        "evidenceCount": 43,
+        "weight": 145.6,
+        "evidenceCount": 45,
         "evidenceIds": [
           "ev_10be601cc844",
           "ev_38ffda84c456",
@@ -2587,8 +2591,8 @@
         "id": "tec_a7752be28ca7",
         "type": "technology",
         "label": "scheduling",
-        "weight": 72.0,
-        "evidenceCount": 19,
+        "weight": 75.0,
+        "evidenceCount": 20,
         "evidenceIds": [
           "ev_8955c7f97293",
           "ev_73daec554acc",
@@ -2608,7 +2612,8 @@
           "ev_409a4cad9d6c",
           "ev_0dcfbca21928",
           "ev_876fe59020c2",
-          "ev_b8207764fa53"
+          "ev_b8207764fa53",
+          "ev_6fdb0461287c"
         ],
         "meta": {}
       },
@@ -2698,8 +2703,8 @@
         "id": "tec_9a50b97687ae",
         "type": "technology",
         "label": "camera-pipeline",
-        "weight": 33.6,
-        "evidenceCount": 11,
+        "weight": 36.4,
+        "evidenceCount": 12,
         "evidenceIds": [
           "ev_24fc32802ae6",
           "ev_f5b81d5e3911",
@@ -2711,7 +2716,8 @@
           "ev_eeb56ff81179",
           "ev_33f2e0ffe1fa",
           "ev_b58158cea78d",
-          "ev_26857d6bfc3f"
+          "ev_26857d6bfc3f",
+          "ev_592e06474e22"
         ],
         "meta": {}
       },
@@ -2867,8 +2873,8 @@
         "id": "pro_c00f61703122",
         "type": "problem",
         "label": "timing",
-        "weight": 214.4,
-        "evidenceCount": 67,
+        "weight": 227.2,
+        "evidenceCount": 69,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_ca9100d095bd",
@@ -3145,6 +3151,32 @@
         "meta": {}
       },
       {
+        "id": "mec_35bd212f40af",
+        "type": "mechanism",
+        "label": "resilience",
+        "weight": 51.2,
+        "evidenceCount": 16,
+        "evidenceIds": [
+          "ev_8e39881b2c46",
+          "ev_25b0af97ebc3",
+          "ev_8b986ae35bbe",
+          "ev_4796fedc0a74",
+          "ev_876fe59020c2",
+          "ev_0e8a0b5a0507",
+          "ev_9c744941209e",
+          "ev_baa9d97d8093",
+          "ev_5c5fb0c79d65",
+          "ev_d6f9a33c0345",
+          "ev_bccc1425ba1d",
+          "ev_d687678f62b0",
+          "ev_90aa16ef32be",
+          "ev_29f1f109dfef",
+          "ev_592e06474e22",
+          "ev_6fdb0461287c"
+        ],
+        "meta": {}
+      },
+      {
         "id": "mec_cb93be7b160d",
         "type": "mechanism",
         "label": "adaptive-control",
@@ -3162,30 +3194,6 @@
           "ev_72215cbb7e90",
           "ev_f2e5c93ae150",
           "ev_11016ad3fdcd"
-        ],
-        "meta": {}
-      },
-      {
-        "id": "mec_35bd212f40af",
-        "type": "mechanism",
-        "label": "resilience",
-        "weight": 44.8,
-        "evidenceCount": 14,
-        "evidenceIds": [
-          "ev_8e39881b2c46",
-          "ev_25b0af97ebc3",
-          "ev_8b986ae35bbe",
-          "ev_4796fedc0a74",
-          "ev_876fe59020c2",
-          "ev_0e8a0b5a0507",
-          "ev_9c744941209e",
-          "ev_baa9d97d8093",
-          "ev_5c5fb0c79d65",
-          "ev_d6f9a33c0345",
-          "ev_bccc1425ba1d",
-          "ev_d687678f62b0",
-          "ev_90aa16ef32be",
-          "ev_29f1f109dfef"
         ],
         "meta": {}
       },
@@ -3696,7 +3704,7 @@
       {
         "id": "can_c7e1a7df1bc0",
         "type": "candidate",
-        "label": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로",
+        "label": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
         "weight": 46.2,
         "evidenceCount": 0,
         "evidenceIds": [],
@@ -4533,8 +4541,8 @@
         "source": "org_0a28693c6218",
         "target": "rep_7944c02b0969",
         "type": "owns",
-        "weight": 403.0,
-        "evidenceCount": 403
+        "weight": 405.0,
+        "evidenceCount": 405
       },
       {
         "source": "rep_7944c02b0969",
@@ -5765,15 +5773,15 @@
         "source": "rep_7944c02b0969",
         "target": "com_8ee491f156d2",
         "type": "contains",
-        "weight": 37.0,
-        "evidenceCount": 37
+        "weight": 39.0,
+        "evidenceCount": 39
       },
       {
         "source": "com_8ee491f156d2",
         "target": "tec_7082c50ec651",
         "type": "implements",
-        "weight": 117.0,
-        "evidenceCount": 18
+        "weight": 123.0,
+        "evidenceCount": 20
       },
       {
         "source": "com_8ee491f156d2",
@@ -5835,22 +5843,22 @@
         "source": "com_8ee491f156d2",
         "target": "tec_859bbf8c3fda",
         "type": "implements",
-        "weight": 48.0,
-        "evidenceCount": 11
+        "weight": 51.0,
+        "evidenceCount": 12
       },
       {
         "source": "com_8ee491f156d2",
         "target": "tec_e73eb10d40b8",
         "type": "implements",
-        "weight": 52.0,
-        "evidenceCount": 14
+        "weight": 65.0,
+        "evidenceCount": 16
       },
       {
         "source": "com_8ee491f156d2",
         "target": "tec_a7752be28ca7",
         "type": "implements",
-        "weight": 18.0,
-        "evidenceCount": 4
+        "weight": 21.0,
+        "evidenceCount": 5
       },
       {
         "source": "com_8ee491f156d2",
@@ -5863,15 +5871,15 @@
         "source": "com_8ee491f156d2",
         "target": "tec_9a50b97687ae",
         "type": "implements",
-        "weight": 2.8,
-        "evidenceCount": 1
+        "weight": 5.6,
+        "evidenceCount": 2
       },
       {
         "source": "com_8ee491f156d2",
         "target": "pro_c00f61703122",
         "type": "reports",
-        "weight": 35.2,
-        "evidenceCount": 11
+        "weight": 48.0,
+        "evidenceCount": 13
       },
       {
         "source": "com_8ee491f156d2",
@@ -5884,8 +5892,8 @@
         "source": "com_8ee491f156d2",
         "target": "tec_b57cc6131571",
         "type": "implements",
-        "weight": 41.6,
-        "evidenceCount": 9
+        "weight": 49.4,
+        "evidenceCount": 11
       },
       {
         "source": "com_8ee491f156d2",
@@ -5940,8 +5948,8 @@
         "source": "com_8ee491f156d2",
         "target": "mec_35bd212f40af",
         "type": "uses",
-        "weight": 3.2,
-        "evidenceCount": 1
+        "weight": 9.6,
+        "evidenceCount": 3
       },
       {
         "source": "com_a8673c81095b",
@@ -8159,8 +8167,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 269,
-      "weight": 1449.0,
+      "evidenceCount": 271,
+      "weight": 1455.0,
       "crossRepository": true,
       "technologyLabel": "ISP 처리",
       "problemLabels": [
@@ -8223,7 +8231,7 @@
         {
           "id": "cand_8024ee726221",
           "slug": "isp-resilience",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로",
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
           "type": "patent"
         },
         {
@@ -8430,8 +8438,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 84,
-      "weight": 317.2,
+      "evidenceCount": 86,
+      "weight": 325.0,
       "crossRepository": true,
       "technologyLabel": "Camera Framework",
       "problemLabels": [
@@ -8482,8 +8490,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 63,
-      "weight": 309.0,
+      "evidenceCount": 64,
+      "weight": 312.0,
       "crossRepository": true,
       "technologyLabel": "Sensor 제어",
       "problemLabels": [
@@ -8548,8 +8556,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 43,
-      "weight": 132.6,
+      "evidenceCount": 45,
+      "weight": 145.6,
       "crossRepository": true,
       "technologyLabel": "카메라 성능",
       "problemLabels": [
@@ -8760,6 +8768,44 @@
       ]
     },
     {
+      "technology": "scheduling",
+      "repositories": [
+        "intel/ipu6-camera-hal",
+        "raspberrypi/libcamera"
+      ],
+      "problems": [
+        "correctness",
+        "known-limitation",
+        "timing"
+      ],
+      "mechanisms": [
+        "calibration",
+        "partitioning",
+        "prediction",
+        "resilience",
+        "state-machine",
+        "synchronization-mechanism"
+      ],
+      "evidenceCount": 20,
+      "weight": 75.0,
+      "crossRepository": true,
+      "technologyLabel": "Pipeline 스케줄링",
+      "problemLabels": [
+        "프레임 정합성 결함",
+        "작성자가 직접 기록한 한계",
+        "타이밍 편차"
+      ],
+      "mechanismLabels": [
+        "캘리브레이션과 보정",
+        "작업 분할",
+        "예측 기반 추정",
+        "점진적 성능 저하 대응",
+        "명시적 상태 기계 제어",
+        "타이밍 동기화"
+      ],
+      "candidates": []
+    },
+    {
       "technology": "camera-hal",
       "repositories": [
         "intel/ipu6-camera-hal",
@@ -8803,44 +8849,6 @@
           "type": "patent"
         }
       ]
-    },
-    {
-      "technology": "scheduling",
-      "repositories": [
-        "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
-      ],
-      "problems": [
-        "correctness",
-        "known-limitation",
-        "timing"
-      ],
-      "mechanisms": [
-        "calibration",
-        "partitioning",
-        "prediction",
-        "resilience",
-        "state-machine",
-        "synchronization-mechanism"
-      ],
-      "evidenceCount": 19,
-      "weight": 72.0,
-      "crossRepository": true,
-      "technologyLabel": "Pipeline 스케줄링",
-      "problemLabels": [
-        "프레임 정합성 결함",
-        "작성자가 직접 기록한 한계",
-        "타이밍 편차"
-      ],
-      "mechanismLabels": [
-        "캘리브레이션과 보정",
-        "작업 분할",
-        "예측 기반 추정",
-        "점진적 성능 저하 대응",
-        "명시적 상태 기계 제어",
-        "타이밍 동기화"
-      ],
-      "candidates": []
     },
     {
       "technology": "debug-profiling",
@@ -8943,11 +8951,12 @@
         "arbitration",
         "calibration",
         "prediction",
+        "resilience",
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 11,
-      "weight": 33.6,
+      "evidenceCount": 12,
+      "weight": 36.4,
       "crossRepository": true,
       "technologyLabel": "Camera Pipeline",
       "problemLabels": [
@@ -8960,6 +8969,7 @@
         "자원 중재",
         "캘리브레이션과 보정",
         "예측 기반 추정",
+        "점진적 성능 저하 대응",
         "명시적 상태 기계 제어",
         "타이밍 동기화"
       ],

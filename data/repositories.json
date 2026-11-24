@@ -8,7 +8,7 @@
       "default_branch": "HEAD",
       "head_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "last_scanned_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "last_scan_time": "2026-11-17T01:28:35.023414+00:00",
+      "last_scan_time": "2026-11-24T03:44:32.032745+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -28,7 +28,7 @@
       "description": "",
       "stars": 50,
       "language": "C",
-      "pushed_at": "2026-10-21T14:59:09Z",
+      "pushed_at": "2026-11-23T08:11:03Z",
       "topicLabels": [
         "3A 제어",
         "Camera Driver 계층",
@@ -50,12 +50,12 @@
       "default_branch": "HEAD",
       "head_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
       "last_scanned_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
-      "last_scan_time": "2026-11-17T01:28:55.582957+00:00",
+      "last_scan_time": "2026-11-24T03:44:54.220422+00:00",
       "scan_mode": "incremental",
       "status": "partial",
-      "status_detail": "incremental file scan over 5 changed paths",
-      "files_scanned": 5,
-      "evidence_count": 403,
+      "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
+      "files_scanned": 0,
+      "evidence_count": 405,
       "candidate_count": 0,
       "topics": [
         "3a",
@@ -68,7 +68,7 @@
         "debug-profiling"
       ],
       "description": "",
-      "stars": 490,
+      "stars": 493,
       "language": "C++",
       "pushed_at": "2026-11-12T15:50:59Z",
       "topicLabels": [
@@ -81,7 +81,7 @@
         "Computational Photography",
         "디버깅 및 프로파일링"
       ],
-      "evidenceCount": 403,
+      "evidenceCount": 405,
       "candidateCount": 40
     },
     {
@@ -92,7 +92,7 @@
       "default_branch": "HEAD",
       "head_sha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
       "last_scanned_sha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
-      "last_scan_time": "2026-11-17T01:29:00.431607+00:00",
+      "last_scan_time": "2026-11-24T03:44:59.428035+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -105,7 +105,7 @@
         "memory-buffer"
       ],
       "description": "",
-      "stars": 15,
+      "stars": 16,
       "language": "C++",
       "pushed_at": "2026-11-09T14:02:55Z",
       "topicLabels": [

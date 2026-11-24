@@ -1,29 +1,27 @@
 {
   "changedCandidates": [
     {
-      "id": "cand_3b51353652cc",
-      "slug": "camera-driver-resilience",
-      "title": "Camera Driver 계층: 작성자가 직접 기록한 한계 대응을 위한 watchdog 복구",
+      "id": "cand_8024ee726221",
+      "slug": "isp-resilience",
+      "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
       "type": "patent",
       "typeLabel": "Patent 후보",
-      "status": "UPDATED",
-      "statusLabel": "내용 변경",
+      "status": "STRENGTHENED",
+      "statusLabel": "근거 강화",
       "verdict": "accepted_with_reservations",
       "verdictLabel": "유보 조건부 통과",
-      "topic": "camera-driver",
-      "topicLabel": "Camera Driver 계층",
+      "topic": "isp",
+      "topicLabel": "ISP 처리",
       "mechanismFamily": "resilience",
       "mechanismLabel": "점진적 성능 저하 대응",
-      "summary": "Camera Driver 계층 영역의 코드가 watchdog 복구 기법을 구현하고 있습니다. 그리고 해당 Repository는 작성자가 직접 기록한 한계 문제를 스스로 보고하고 있습니다.",
+      "summary": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 타이밍 편차 문제를 스스로 보고하고 있습니다.",
       "repositories": [
-        "raspberrypi/libcamera",
-        "raspberrypi/libpisp",
-        "intel/ipu6-camera-hal"
+        "raspberrypi/libcamera"
       ],
-      "evidenceCount": 12,
+      "evidenceCount": 15,
       "scores": {
         "evidence_strength": {
-          "value": 96.0,
+          "value": 100.0,
           "label": "증거 강도"
         },
         "patent_potential": {
@@ -31,7 +29,7 @@
           "label": "Patent 가능성"
         },
         "paper_potential": {
-          "value": 0.0,
+          "value": 36.0,
           "label": "Paper 가능성"
         },
         "novelty_confidence": {
@@ -39,12 +37,294 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-11-14T15:28:48Z",
-      "firstSeenAt": "2024-03-28T14:40:33Z",
-      "statusReason": "증거 수는 같지만 서술 내용이 바뀌었습니다."
+      "lastUpdatedAt": "2026-11-22T11:29:17Z",
+      "firstSeenAt": "2025-04-25T07:43:16Z",
+      "statusReason": "증거가 13건에서 15건으로 늘었습니다."
     }
   ],
   "recentEvidence": [
+    {
+      "id": "ev_592e06474e22",
+      "org": "raspberrypi",
+      "repo": "libcamera",
+      "kind": "pull_request",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "PR #370",
+      "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
+      "snippet": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu",
+      "url": "https://github.com/raspberrypi/libcamera/pull/370",
+      "observed_at": "2026-11-22T11:29:17Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline() Reported"
+        },
+        {
+          "kind": "domain",
+          "term": "latency",
+          "family": "performance",
+          "weight": 2.6,
+          "context": ", which then waits for the one after it — one frame of latency, gained for good, on every occurrence. Each waiting j"
+        },
+        {
+          "kind": "domain",
+          "term": "camera manager",
+          "family": "camera-framework",
+          "weight": 2.6,
+          "context": "If other threads open and close descriptors while the camera manager starts, the config node can end up with the highest of"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "four consecutive frames (a gap of 100 to 133 ms at 30 fps) stops the camera for good. ### Fix Test the job tha"
+        },
+        {
+          "kind": "domain",
+          "term": "request completion",
+          "family": "camera-pipeline",
+          "weight": 2.8,
+          "context": "e and queues them again a given time later; latency is request completion time minus `SensorTimestamp`. | Requests held back |"
+        },
+        {
+          "kind": "domain",
+          "term": "sensor mode",
+          "family": "sensor-control",
+          "weight": 3.0,
+          "context": "rder in 26,763). With a busy Back End instead (640x480 sensor mode at 200 fps, 3840x2160 output), the camera with the con"
+        },
+        {
+          "kind": "problem",
+          "term": "timeout",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "y runs while buffers are queued on it, so the frontend timeout does not fire and the camera stays in the running stat"
+        },
+        {
+          "kind": "problem",
+          "term": "out of order",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "0581c2 with this change (48 trials, no frame delivered out of order in 26,763). With a busy Back End instead (640x480 sens"
+        },
+        {
+          "kind": "mechanism",
+          "term": "watchdog",
+          "family": "resilience",
+          "weight": 3.2,
+          "context": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu"
+        },
+        {
+          "kind": "evaluation",
+          "term": "reproduc",
+          "family": "experiment",
+          "weight": 3.0,
+          "context": "in #369, which has the full analysis and a standalone reproducer. ### Problem `tryRunPipeline()` asks `cfeJobComplete"
+        }
+      ],
+      "repository": "raspberrypi/libcamera",
+      "kindLabel": "Pull Request",
+      "location": "raspberrypi/libcamera / PR #370",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "latency",
+            "camera manager",
+            "fps",
+            "request completion",
+            "sensor mode"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "timeout",
+            "out of order"
+          ]
+        },
+        {
+          "kind": "mechanism",
+          "label": "메커니즘",
+          "terms": [
+            "watchdog"
+          ]
+        },
+        {
+          "kind": "evaluation",
+          "label": "평가",
+          "terms": [
+            "reproduc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_6fdb0461287c",
+      "org": "raspberrypi",
+      "repo": "libcamera",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #369",
+      "title": "rpi/pisp: a camera stops delivering frames for good, with nothing logged, when a frame's CFE config buffer is dequeued last",
+      "snippet": "s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu",
+      "url": "https://github.com/raspberrypi/libcamera/issues/369",
+      "observed_at": "2026-11-22T10:58:18Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "rpi/pisp: a camera stops delivering frames for good, with nothi"
+        },
+        {
+          "kind": "domain",
+          "term": "pipeline handler",
+          "family": "camera-framework",
+          "weight": 2.6,
+          "context": "mera brings the frames back. The cause is in the PiSP pipeline handler. The check that decides whether a CFE job may be run l"
+        },
+        {
+          "kind": "domain",
+          "term": "camera manager",
+          "family": "camera-framework",
+          "weight": 2.6,
+          "context": "se what makes it susceptible does not change while the camera manager lives. - Shortly before the stall the latency of that"
+        },
+        {
+          "kind": "domain",
+          "term": "latency",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "e camera manager lives. - Shortly before the stall the latency of that camera typically grows in steps of exactly one"
+        },
+        {
+          "kind": "domain",
+          "term": "dispatch",
+          "family": "scheduling",
+          "weight": 3.0,
+          "context": "ecome ready at essentially the same time, and the poll dispatcher services ready descriptors in ascending numerical orde"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "ive frames arrive with nothing queued is enough. At 30 fps that gap is only 100 to 133 ms. An application that is"
+        },
+        {
+          "kind": "domain",
+          "term": "frame rate",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "uests back costs the affected camera about 40 % of its frame rate and some 20 ms of latency, again with no change for th"
+        },
+        {
+          "kind": "problem",
+          "term": "timeout",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "vering frames permanently. No error, no warning and no timeout is reported by libcamera, the camera stays in the Runn"
+        },
+        {
+          "kind": "problem",
+          "term": "stall",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "e while the camera manager lives. - Shortly before the stall the latency of that camera typically grows in steps of"
+        },
+        {
+          "kind": "mechanism",
+          "term": "watchdog",
+          "family": "resilience",
+          "weight": 3.2,
+          "context": "s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu"
+        },
+        {
+          "kind": "effect",
+          "term": "lower",
+          "family": "reduction",
+          "weight": 2.6,
+          "context": "last when another thread of the same process closes a lower-numbered descriptor between the opening of the config"
+        },
+        {
+          "kind": "evaluation",
+          "term": "reproduc",
+          "family": "experiment",
+          "weight": 3.0,
+          "context": "xie), kernel 6.18.50+rpt-rpi-2712, two IMX219 modules. Reproduced with the stock libcamera 0.7.2+rpt20261009-1 packages"
+        }
+      ],
+      "repository": "raspberrypi/libcamera",
+      "kindLabel": "Issue",
+      "location": "raspberrypi/libcamera / Issue #369",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "pipeline handler",
+            "camera manager",
+            "latency",
+            "dispatch",
+            "fps",
+            "frame rate"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "timeout",
+            "stall"
+          ]
+        },
+        {
+          "kind": "mechanism",
+          "label": "메커니즘",
+          "terms": [
+            "watchdog"
+          ]
+        },
+        {
+          "kind": "effect",
+          "label": "효과",
+          "terms": [
+            "lower"
+          ]
+        },
+        {
+          "kind": "evaluation",
+          "label": "평가",
+          "terms": [
+            "reproduc"
+          ]
+        }
+      ]
+    },
     {
       "id": "ev_f01dec7e16ed",
       "org": "intel",
@@ -5146,137 +5426,13 @@
           ]
         }
       ]
-    },
-    {
-      "id": "ev_da974a1d8f24",
-      "org": "raspberrypi",
-      "repo": "libcamera",
-      "kind": "commit",
-      "path": "include/libcamera/control_ids.h.in",
-      "symbol": null,
-      "symbol_kind": null,
-      "line_start": null,
-      "line_end": null,
-      "commit_sha": "974102049a41029ef2151931db1e24113ca5fe3f",
-      "ref": null,
-      "title": "libcamera: controls: Remove common enum prefix",
-      "snippet": "libcamera: controls: Remove common enum prefix At the moment all enumerators have a common prefix, in many cases the name of the control, but not always. This is reasonable for C++ because currently non-scoped enumerations are used, so some kind of prefix is needed to differentiate common names like `Auto`, `Manual`, …",
-      "url": "https://github.com/raspberrypi/libcamera/commit/974102049a41029ef2151931db1e24113ca5fe3f",
-      "observed_at": "2026-09-21T11:04:37+02:00",
-      "first_seen_commit": null,
-      "first_seen_at": null,
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "ipa",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "arse configuration files, these are also affected: * ipa::AgcMeanLuminance::parseConstraintModes * ipa::AwbAl"
-        },
-        {
-          "kind": "domain",
-          "term": "agc",
-          "family": "3a",
-          "weight": 3.2,
-          "context": "thmBase::parseModeConfigs * ipa::rkisp1::algorithms::Agc::parseMeteringModes * ConfigParser::parseLocation Si"
-        },
-        {
-          "kind": "problem",
-          "term": "flicker",
-          "family": "correctness",
-          "weight": 3.0,
-          "context": "stom -> AeExposureModeCustom libcamera::AeFlickerMode FlickerOff -> AeFlickerModeOff FlickerManual -> AeFlickerModeMan"
-        }
-      ],
-      "repository": "raspberrypi/libcamera",
-      "kindLabel": "Commit",
-      "location": "raspberrypi/libcamera / include/libcamera/control_ids.h.in / 974102049a",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "ipa",
-            "agc"
-          ]
-        },
-        {
-          "kind": "problem",
-          "label": "문제",
-          "terms": [
-            "flicker"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ev_72deae0ebb44",
-      "org": "raspberrypi",
-      "repo": "libcamera",
-      "kind": "code",
-      "path": "src/ipa/rkisp1/algorithms/lsc.cpp",
-      "symbol": "LensShadingCorrection::LensShadingCorrection",
-      "symbol_kind": "function",
-      "line_start": 107,
-      "line_end": 110,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function LensShadingCorrection::LensShadingCorrection",
-      "snippet": "\\class LensShadingCorrection \\brief RkISP1 Lens Shading Correction control Due to the optical characteristics of the lens, the light intensity received by the sensor is not uniform. The Lens Shading Correction algorithm applies multipliers to all pixels to compensate for the lens shading effect. The coefficients are s…",
-      "url": "https://github.com/raspberrypi/libcamera/blob/c682979b50695b93526adb1e66db33743484b63b/src/ipa/rkisp1/algorithms/lsc.cpp#L107-L110",
-      "observed_at": "2026-09-18T11:10:50+02:00",
-      "first_seen_commit": "6ebe4fdbe8237fc9c3391445173387ac84662bb6",
-      "first_seen_at": "2026-09-18T11:10:50+02:00",
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "lens shading",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "\\class LensShadingCorrection"
-        },
-        {
-          "kind": "mechanism",
-          "term": "characteris",
-          "family": "calibration",
-          "weight": 3.4,
-          "context": "SP1 Lens Shading Correction control Due to the optical characteristics of the lens, the light intensity received by the senso"
-        },
-        {
-          "kind": "mechanism",
-          "term": "compensat",
-          "family": "calibration",
-          "weight": 3.4,
-          "context": "rection algorithm applies multipliers to all pixels to compensate for the lens shading effect. The coefficients are spec"
-        }
-      ],
-      "repository": "raspberrypi/libcamera",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libcamera / src/ipa/rkisp1/algorithms/lsc.cpp / LensShadingCorrection::LensShadingCorrection / L107-L110",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "lens shading"
-          ]
-        },
-        {
-          "kind": "mechanism",
-          "label": "메커니즘",
-          "terms": [
-            "characteris",
-            "compensat"
-          ]
-        }
-      ]
     }
   ],
   "technologyChanges": [
     {
       "technology": "isp",
       "technologyLabel": "ISP 처리",
-      "evidenceCount": 483,
+      "evidenceCount": 485,
       "candidateCount": 8,
       "newCandidates": 0
     },
@@ -5297,21 +5453,21 @@
     {
       "technology": "camera-framework",
       "technologyLabel": "Camera Framework",
-      "evidenceCount": 122,
+      "evidenceCount": 125,
       "candidateCount": 1,
       "newCandidates": 0
     },
     {
       "technology": "sensor-control",
       "technologyLabel": "Sensor 제어",
-      "evidenceCount": 103,
+      "evidenceCount": 104,
       "candidateCount": 4,
       "newCandidates": 0
     },
     {
       "technology": "performance",
       "technologyLabel": "카메라 성능",
-      "evidenceCount": 51,
+      "evidenceCount": 56,
       "candidateCount": 3,
       "newCandidates": 0
     },
@@ -5332,7 +5488,7 @@
     {
       "technology": "scheduling",
       "technologyLabel": "Pipeline 스케줄링",
-      "evidenceCount": 24,
+      "evidenceCount": 25,
       "candidateCount": 0,
       "newCandidates": 0
     },

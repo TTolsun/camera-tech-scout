@@ -1,8 +1,8 @@
 {
-  "runId": "run_20261117T012825Z",
+  "runId": "run_20261124T034421Z",
   "mode": "live",
-  "startedAt": "2026-11-17T01:28:25.073204+00:00",
-  "generatedAt": "2026-11-17T01:29:01.138961+00:00",
+  "startedAt": "2026-11-24T03:44:21.050695+00:00",
+  "generatedAt": "2026-11-24T03:45:00.126702+00:00",
   "dryRun": false,
   "configPath": "sources.yaml",
   "engine": {

@@ -195,8 +195,8 @@
     "type": "candidate",
     "id": "cand_8024ee726221",
     "slug": "isp-resilience",
-    "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로",
-    "body": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 작성자가 직접 기록한 한계 문제를 스스로 보고하고 있습니다. 수집된 자료는 작성자가 직접 기록한 한계, 프레임 정합성 결함, 타이밍 편차 문제를 보고하고 있습니다. 그 내용이 기재된 위치 중 하나는 다음과 같습니다: “] [265] ERROR IPCPipe ipc_pipe_unixsocket.cpp:134 Call timeout! [0:05:59.429475071] [265] ERROR IPCPipe ipc_pipe_unix” 구현은 ISP 처리 내부에서 fallback 경로 기법을 결합하고 있습니다. 해당 구현은 다음 위치에서 확인됩니다: BlackLevelCorrection::init (src/ipa/rkisp1/algorithms/blc.cpp); IPU3CameraData::loadIPA (src/libcamera/pipeline/ipu3/ipu3.cpp); SoftwareIsp::SoftwareIsp (src/libcamera/software_isp/software_isp.cpp). 효과가 문장으로 주장되어 있습니다(avoid, prevent, reduc). 다만 수집된 자료에는 이를 뒷받침하는 측정값이 함께 기재되어 있지 않습니다. isp fall back to camera fall back to fall back to known limitation camera fall back to correctness camera image sensor isp control raspberrypi/libcamera ISP 처리 점진적 성능 저하 대응",
+    "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
+    "body": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 타이밍 편차 문제를 스스로 보고하고 있습니다. 수집된 자료는 타이밍 편차, 작성자가 직접 기록한 한계, 프레임 정합성 결함 문제를 보고하고 있습니다. 그 내용이 기재된 위치 중 하나는 다음과 같습니다: “s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu” 구현은 ISP 처리 내부에서 fallback 경로, watchdog 복구 기법을 결합하고 있습니다. 해당 구현은 다음 위치에서 확인됩니다: BlackLevelCorrection::init (src/ipa/rkisp1/algorithms/blc.cpp); IPU3CameraData::loadIPA (src/libcamera/pipeline/ipu3/ipu3.cpp); SoftwareIsp::SoftwareIsp (src/libcamera/software_isp/software_isp.cpp). 효과가 문장으로 주장되어 있습니다(avoid, lower, prevent). 다만 수집된 자료에는 이를 뒷받침하는 측정값이 함께 기재되어 있지 않습니다. isp fall back to camera fall back to fall back to timing camera fall back to known limitation camera isp watchdog camera watchdog watchdog timing camera watchdog known limitation camera image sensor isp control raspberrypi/libcamera ISP 처리 점진적 성능 저하 대응",
     "url": "/discoveries/isp-resilience/"
   },
   {

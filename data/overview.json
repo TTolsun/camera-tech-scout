@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T01:29:01.138961+00:00",
+  "generatedAt": "2026-11-24T03:45:00.126702+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,14 +7,14 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-11-17T01:29:00.431607+00:00",
-  "evidenceCount": 486,
+  "lastScanTime": "2026-11-24T03:44:59.428035+00:00",
+  "evidenceCount": 488,
   "candidateCount": 40,
   "counts": {
     "new": 0,
-    "strengthened": 0,
+    "strengthened": 1,
     "weakened": 0,
-    "updated": 1,
+    "updated": 0,
     "needsVerification": 0,
     "unchanged": 39,
     "patent": 29,
@@ -37,7 +37,7 @@
     {
       "kind": "issue",
       "label": "Issue",
-      "count": 37
+      "count": 38
     },
     {
       "kind": "doc",
@@ -47,7 +47,7 @@
     {
       "kind": "pull_request",
       "label": "Pull Request",
-      "count": 13
+      "count": 14
     },
     {
       "kind": "config",
@@ -394,7 +394,7 @@
     {
       "technology": "isp",
       "technologyLabel": "ISP 처리",
-      "evidenceCount": 483,
+      "evidenceCount": 485,
       "candidateCount": 8,
       "newCandidates": 0
     },
@@ -415,21 +415,21 @@
     {
       "technology": "camera-framework",
       "technologyLabel": "Camera Framework",
-      "evidenceCount": 122,
+      "evidenceCount": 125,
       "candidateCount": 1,
       "newCandidates": 0
     },
     {
       "technology": "sensor-control",
       "technologyLabel": "Sensor 제어",
-      "evidenceCount": 103,
+      "evidenceCount": 104,
       "candidateCount": 4,
       "newCandidates": 0
     },
     {
       "technology": "performance",
       "technologyLabel": "카메라 성능",
-      "evidenceCount": 51,
+      "evidenceCount": 56,
       "candidateCount": 3,
       "newCandidates": 0
     },
@@ -450,7 +450,7 @@
     {
       "technology": "scheduling",
       "technologyLabel": "Pipeline 스케줄링",
-      "evidenceCount": 24,
+      "evidenceCount": 25,
       "candidateCount": 0,
       "newCandidates": 0
     },

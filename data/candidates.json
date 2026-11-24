@@ -13874,7 +13874,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_c879fdd94bb2",
@@ -25016,7 +25016,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_c879fdd94bb2",
@@ -30739,7 +30739,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_c879fdd94bb2",
@@ -32295,7 +32295,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_c879fdd94bb2",
@@ -34404,7 +34404,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_c879fdd94bb2",
@@ -35861,7 +35861,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_c879fdd94bb2",
@@ -44604,21 +44604,21 @@
     {
       "id": "cand_8024ee726221",
       "slug": "isp-resilience",
-      "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로",
+      "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
       "type": "patent",
       "signature": "isp|resilience",
       "topic": "isp",
       "mechanismFamily": "resilience",
-      "summary": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 작성자가 직접 기록한 한계 문제를 스스로 보고하고 있습니다.",
+      "summary": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 타이밍 편차 문제를 스스로 보고하고 있습니다.",
       "problem": {
-        "text": "수집된 자료는 작성자가 직접 기록한 한계, 프레임 정합성 결함, 타이밍 편차 문제를 보고하고 있습니다. 그 내용이 기재된 위치 중 하나는 다음과 같습니다: “] [265] ERROR IPCPipe ipc_pipe_unixsocket.cpp:134 Call timeout! [0:05:59.429475071] [265] ERROR IPCPipe ipc_pipe_unix”",
+        "text": "수집된 자료는 타이밍 편차, 작성자가 직접 기록한 한계, 프레임 정합성 결함 문제를 보고하고 있습니다. 그 내용이 기재된 위치 중 하나는 다음과 같습니다: “s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu”",
         "evidence_ids": [
+          "ev_6fdb0461287c",
           "ev_409a4cad9d6c",
           "ev_d060283532f1",
           "ev_9f81c0e63c0c",
           "ev_68ecb41e3899",
-          "ev_7f8bcb1ee663",
-          "ev_841b902d08f7"
+          "ev_7f8bcb1ee663"
         ],
         "confidence": ""
       },
@@ -44630,7 +44630,7 @@
         "confidence": ""
       },
       "proposedTechnique": {
-        "text": "구현은 ISP 처리 내부에서 fallback 경로 기법을 결합하고 있습니다. 해당 구현은 다음 위치에서 확인됩니다: BlackLevelCorrection::init (src/ipa/rkisp1/algorithms/blc.cpp); IPU3CameraData::loadIPA (src/libcamera/pipeline/ipu3/ipu3.cpp); SoftwareIsp::SoftwareIsp (src/libcamera/software_isp/software_isp.cpp).",
+        "text": "구현은 ISP 처리 내부에서 fallback 경로, watchdog 복구 기법을 결합하고 있습니다. 해당 구현은 다음 위치에서 확인됩니다: BlackLevelCorrection::init (src/ipa/rkisp1/algorithms/blc.cpp); IPU3CameraData::loadIPA (src/libcamera/pipeline/ipu3/ipu3.cpp); SoftwareIsp::SoftwareIsp (src/libcamera/software_isp/software_isp.cpp).",
         "evidence_ids": [
           "ev_8b986ae35bbe",
           "ev_9c744941209e",
@@ -44639,27 +44639,27 @@
         "confidence": ""
       },
       "difference": {
-        "text": "이전 동작이 변경 이력에 서술되어 있고, 현재 코드는 그 대신 fallback 경로 기법을 사용합니다. 이 대조가 본 후보의 차별점 근거입니다.",
+        "text": "이전 동작이 변경 이력에 서술되어 있고, 현재 코드는 그 대신 fallback 경로, watchdog 복구 기법을 사용합니다. 이 대조가 본 후보의 차별점 근거입니다.",
         "evidence_ids": [
           "ev_841b902d08f7"
         ],
         "confidence": ""
       },
       "technicalEffect": {
-        "text": "효과가 문장으로 주장되어 있습니다(avoid, prevent, reduc). 다만 수집된 자료에는 이를 뒷받침하는 측정값이 함께 기재되어 있지 않습니다.",
+        "text": "효과가 문장으로 주장되어 있습니다(avoid, lower, prevent). 다만 수집된 자료에는 이를 뒷받침하는 측정값이 함께 기재되어 있지 않습니다.",
         "evidence_ids": [
           "ev_8e39881b2c46",
           "ev_8b986ae35bbe",
-          "ev_841b902d08f7",
-          "ev_68ecb41e3899"
+          "ev_6fdb0461287c",
+          "ev_841b902d08f7"
         ],
         "confidence": "LOW_CONFIDENCE"
       },
       "patentAngle": {
-        "coreConcept": "ISP 처리 내부에서 작성자가 직접 기록한 한계 문제에 대응하기 위해 fallback 경로 기법을 사용합니다.",
+        "coreConcept": "ISP 처리 내부에서 타이밍 편차 문제에 대응하기 위해 fallback 경로, watchdog 복구 기법을 사용합니다.",
         "claimElements": [
           "ISP 처리 내부의 런타임 수치를 관측하는 단계",
-          "fallback 경로 기법을 사용하여 제어 결정을 도출하는 단계",
+          "fallback 경로, watchdog 복구 기법을 사용하여 제어 결정을 도출하는 단계",
           "다음 프레임이 생성되기 전에 그 결정을 Camera Pipeline에 적용하는 단계",
           "Pipeline에 대한 측정 가능한 효과 (NEEDS_VERIFICATION: 수치를 찾지 못했습니다)"
         ],
@@ -44680,7 +44680,8 @@
             "raspberrypi/libcamera:Documentation",
             "raspberrypi/libcamera:ipa/rkisp1",
             "raspberrypi/libcamera:libcamera/pipeline",
-            "raspberrypi/libcamera:libcamera/software_isp"
+            "raspberrypi/libcamera:libcamera/software_isp",
+            "raspberrypi/libcamera:(repository level)"
           ],
           "generalisation": "NEEDS_VERIFICATION",
           "note": "적용 범위는 스캔이 실제로 관측한 범위입니다. 이 아이디어가 해당 Component를 넘어 일반화되는지는 확인되지 않았습니다."
@@ -44703,11 +44704,13 @@
           "Repository가 보고한 실패를 주입하여 메커니즘이 실제로 반응하는지 확인합니다."
         ],
         "ablation": [
-          "fallback 경로 요소만 비활성화하고 나머지 메커니즘은 유지합니다."
+          "fallback 경로 요소만 비활성화하고 나머지 메커니즘은 유지합니다.",
+          "watchdog 복구 요소만 비활성화하고 나머지 메커니즘은 유지합니다."
         ],
         "reproducibility": "구현이 공개되어 있으므로 메커니즘 자체는 재구성할 수 있습니다. 다만 측정을 재현하는 데 필요한 캡처 하드웨어와 튜닝 데이터는 NEEDS_VERIFICATION 상태입니다.",
         "evaluationSignalsFound": [
-          "benchmark"
+          "benchmark",
+          "reproduc"
         ],
         "additionalExperimentsNeeded": [
           "Repository에 존재하지 않는, 정량화된 기준선 측정이 필요합니다.",
@@ -44717,8 +44720,12 @@
       "priorArtKeywords": [
         "isp fall back to",
         "camera fall back to",
+        "fall back to timing camera",
         "fall back to known limitation camera",
-        "fall back to correctness camera",
+        "isp watchdog",
+        "camera watchdog",
+        "watchdog timing camera",
+        "watchdog known limitation camera",
         "image sensor isp control"
       ],
       "evidenceIds": [
@@ -44727,6 +44734,8 @@
         "ev_9c744941209e",
         "ev_90aa16ef32be",
         "ev_29f1f109dfef",
+        "ev_592e06474e22",
+        "ev_6fdb0461287c",
         "ev_409a4cad9d6c",
         "ev_7f8bcb1ee663",
         "ev_a011b12d8263",
@@ -44752,6 +44761,7 @@
       "technologies": [
         "camera-driver",
         "camera-framework",
+        "camera-pipeline",
         "image-quality",
         "isp",
         "memory-buffer",
@@ -44761,13 +44771,13 @@
       ],
       "scores": {
         "evidence_strength": {
-          "value": 86.0,
+          "value": 100.0,
           "label": "증거 강도",
           "caveat": null,
           "reasons": [
             {
-              "text": "증거가 서로 다른 4종의 출처에서 확보되었습니다(Source Code, Commit, 문서, Issue).",
-              "delta": 56.0,
+              "text": "증거가 서로 다른 5종의 출처에서 확보되었습니다(Source Code, Commit, 문서, Issue, Pull Request).",
+              "delta": 70.0,
               "evidence_ids": [
                 "ev_8e39881b2c46",
                 "ev_8b986ae35bbe",
@@ -44776,7 +44786,7 @@
               ]
             },
             {
-              "text": "증거 레코드가 총 13건입니다.",
+              "text": "증거 레코드가 총 15건입니다.",
               "delta": 20.0,
               "evidence_ids": []
             },
@@ -44813,7 +44823,7 @@
               "evidence_ids": []
             },
             {
-              "text": "메커니즘이 4개 Component, 1개 Repository에 걸쳐 나타나므로 일반화 가능성이 있습니다.",
+              "text": "메커니즘이 5개 Component, 1개 Repository에 걸쳐 나타나므로 일반화 가능성이 있습니다.",
               "delta": 10.0,
               "evidence_ids": []
             },
@@ -44835,7 +44845,7 @@
           "caveat": null,
           "reasons": [
             {
-              "text": "평가 관련 어휘가 존재합니다(benchmark).",
+              "text": "평가 관련 어휘가 존재합니다(benchmark, reproduc).",
               "delta": 18.0,
               "evidence_ids": []
             },
@@ -44922,7 +44932,7 @@
           "rule": "R6",
           "title": "Evidence가 충분한가",
           "passed": true,
-          "detail": "증거 13건이 4종에 걸쳐 있습니다(Source Code, Commit, 문서, Issue).",
+          "detail": "증거 15건이 5종에 걸쳐 있습니다(Source Code, Commit, 문서, Issue, Pull Request).",
           "evidence_ids": []
         },
         {
@@ -44945,14 +44955,14 @@
           "evidence_ids": [
             "ev_8e39881b2c46",
             "ev_8b986ae35bbe",
-            "ev_841b902d08f7",
-            "ev_68ecb41e3899"
+            "ev_6fdb0461287c",
+            "ev_841b902d08f7"
           ]
         }
       ],
       "verdict": "accepted_with_reservations",
-      "status": "UNCHANGED",
-      "statusReason": "직전 스캔 이후 변화가 없습니다.",
+      "status": "STRENGTHENED",
+      "statusReason": "증거가 13건에서 15건으로 늘었습니다.",
       "timeline": [
         {
           "at": "2025-04-25T07:43:16Z",
@@ -45041,18 +45051,35 @@
           "title": "libcamera: pipeline: simple: Prefer CSI2 packed bayer formats over unpacket formats",
           "evidenceId": "ev_841b902d08f7",
           "url": "https://github.com/raspberrypi/libcamera/commit/ec773a6b26ca648876cfc5c017ec8c576a50fc00"
+        },
+        {
+          "at": "2026-11-22T10:58:18Z",
+          "kind": "issue",
+          "kindLabel": "Issue",
+          "title": "rpi/pisp: a camera stops delivering frames for good, with nothing logged, when a frame's CFE config buffer is dequeued last",
+          "evidenceId": "ev_6fdb0461287c",
+          "url": "https://github.com/raspberrypi/libcamera/issues/369"
+        },
+        {
+          "at": "2026-11-22T11:29:17Z",
+          "kind": "pull_request",
+          "kindLabel": "Pull Request",
+          "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
+          "evidenceId": "ev_592e06474e22",
+          "url": "https://github.com/raspberrypi/libcamera/pull/370"
         }
       ],
       "firstSeenAt": "2025-04-25T07:43:16Z",
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
+      "lastUpdatedAt": "2026-11-22T11:29:17Z",
       "typeLabel": "Patent 후보",
-      "statusLabel": "변화 없음",
+      "statusLabel": "근거 강화",
       "verdictLabel": "유보 조건부 통과",
       "topicLabel": "ISP 처리",
       "mechanismLabel": "점진적 성능 저하 대응",
       "technologyLabels": [
         "Camera Driver 계층",
         "Camera Framework",
+        "Camera Pipeline",
         "화질",
         "ISP 처리",
         "Buffer 및 메모리 관리",
@@ -45547,6 +45574,288 @@
               "label": "메커니즘",
               "terms": [
                 "fall back to"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ev_592e06474e22",
+          "org": "raspberrypi",
+          "repo": "libcamera",
+          "kind": "pull_request",
+          "path": null,
+          "symbol": null,
+          "symbol_kind": null,
+          "line_start": null,
+          "line_end": null,
+          "commit_sha": null,
+          "ref": "PR #370",
+          "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
+          "snippet": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu",
+          "url": "https://github.com/raspberrypi/libcamera/pull/370",
+          "observed_at": "2026-11-22T11:29:17Z",
+          "first_seen_commit": null,
+          "first_seen_at": null,
+          "signals": [
+            {
+              "kind": "domain",
+              "term": "pisp",
+              "family": "isp",
+              "weight": 3.0,
+              "context": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline() Reported"
+            },
+            {
+              "kind": "domain",
+              "term": "latency",
+              "family": "performance",
+              "weight": 2.6,
+              "context": ", which then waits for the one after it — one frame of latency, gained for good, on every occurrence. Each waiting j"
+            },
+            {
+              "kind": "domain",
+              "term": "camera manager",
+              "family": "camera-framework",
+              "weight": 2.6,
+              "context": "If other threads open and close descriptors while the camera manager starts, the config node can end up with the highest of"
+            },
+            {
+              "kind": "domain",
+              "term": "fps",
+              "family": "performance",
+              "weight": 2.6,
+              "context": "four consecutive frames (a gap of 100 to 133 ms at 30 fps) stops the camera for good. ### Fix Test the job tha"
+            },
+            {
+              "kind": "domain",
+              "term": "request completion",
+              "family": "camera-pipeline",
+              "weight": 2.8,
+              "context": "e and queues them again a given time later; latency is request completion time minus `SensorTimestamp`. | Requests held back |"
+            },
+            {
+              "kind": "domain",
+              "term": "sensor mode",
+              "family": "sensor-control",
+              "weight": 3.0,
+              "context": "rder in 26,763). With a busy Back End instead (640x480 sensor mode at 200 fps, 3840x2160 output), the camera with the con"
+            },
+            {
+              "kind": "problem",
+              "term": "timeout",
+              "family": "timing",
+              "weight": 3.2,
+              "context": "y runs while buffers are queued on it, so the frontend timeout does not fire and the camera stays in the running stat"
+            },
+            {
+              "kind": "problem",
+              "term": "out of order",
+              "family": "timing",
+              "weight": 3.2,
+              "context": "0581c2 with this change (48 trials, no frame delivered out of order in 26,763). With a busy Back End instead (640x480 sens"
+            },
+            {
+              "kind": "mechanism",
+              "term": "watchdog",
+              "family": "resilience",
+              "weight": 3.2,
+              "context": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu"
+            },
+            {
+              "kind": "evaluation",
+              "term": "reproduc",
+              "family": "experiment",
+              "weight": 3.0,
+              "context": "in #369, which has the full analysis and a standalone reproducer. ### Problem `tryRunPipeline()` asks `cfeJobComplete"
+            }
+          ],
+          "repository": "raspberrypi/libcamera",
+          "kindLabel": "Pull Request",
+          "location": "raspberrypi/libcamera / PR #370",
+          "signalSummary": [
+            {
+              "kind": "domain",
+              "label": "기술 영역",
+              "terms": [
+                "pisp",
+                "latency",
+                "camera manager",
+                "fps",
+                "request completion",
+                "sensor mode"
+              ]
+            },
+            {
+              "kind": "problem",
+              "label": "문제",
+              "terms": [
+                "timeout",
+                "out of order"
+              ]
+            },
+            {
+              "kind": "mechanism",
+              "label": "메커니즘",
+              "terms": [
+                "watchdog"
+              ]
+            },
+            {
+              "kind": "evaluation",
+              "label": "평가",
+              "terms": [
+                "reproduc"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ev_6fdb0461287c",
+          "org": "raspberrypi",
+          "repo": "libcamera",
+          "kind": "issue",
+          "path": null,
+          "symbol": null,
+          "symbol_kind": null,
+          "line_start": null,
+          "line_end": null,
+          "commit_sha": null,
+          "ref": "Issue #369",
+          "title": "rpi/pisp: a camera stops delivering frames for good, with nothing logged, when a frame's CFE config buffer is dequeued last",
+          "snippet": "s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu",
+          "url": "https://github.com/raspberrypi/libcamera/issues/369",
+          "observed_at": "2026-11-22T10:58:18Z",
+          "first_seen_commit": null,
+          "first_seen_at": null,
+          "signals": [
+            {
+              "kind": "domain",
+              "term": "pisp",
+              "family": "isp",
+              "weight": 3.0,
+              "context": "rpi/pisp: a camera stops delivering frames for good, with nothi"
+            },
+            {
+              "kind": "domain",
+              "term": "pipeline handler",
+              "family": "camera-framework",
+              "weight": 2.6,
+              "context": "mera brings the frames back. The cause is in the PiSP pipeline handler. The check that decides whether a CFE job may be run l"
+            },
+            {
+              "kind": "domain",
+              "term": "camera manager",
+              "family": "camera-framework",
+              "weight": 2.6,
+              "context": "se what makes it susceptible does not change while the camera manager lives. - Shortly before the stall the latency of that"
+            },
+            {
+              "kind": "domain",
+              "term": "latency",
+              "family": "performance",
+              "weight": 2.6,
+              "context": "e camera manager lives. - Shortly before the stall the latency of that camera typically grows in steps of exactly one"
+            },
+            {
+              "kind": "domain",
+              "term": "dispatch",
+              "family": "scheduling",
+              "weight": 3.0,
+              "context": "ecome ready at essentially the same time, and the poll dispatcher services ready descriptors in ascending numerical orde"
+            },
+            {
+              "kind": "domain",
+              "term": "fps",
+              "family": "performance",
+              "weight": 2.6,
+              "context": "ive frames arrive with nothing queued is enough. At 30 fps that gap is only 100 to 133 ms. An application that is"
+            },
+            {
+              "kind": "domain",
+              "term": "frame rate",
+              "family": "performance",
+              "weight": 2.6,
+              "context": "uests back costs the affected camera about 40 % of its frame rate and some 20 ms of latency, again with no change for th"
+            },
+            {
+              "kind": "problem",
+              "term": "timeout",
+              "family": "timing",
+              "weight": 3.2,
+              "context": "vering frames permanently. No error, no warning and no timeout is reported by libcamera, the camera stays in the Runn"
+            },
+            {
+              "kind": "problem",
+              "term": "stall",
+              "family": "timing",
+              "weight": 3.2,
+              "context": "e while the camera manager lives. - Shortly before the stall the latency of that camera typically grows in steps of"
+            },
+            {
+              "kind": "mechanism",
+              "term": "watchdog",
+              "family": "resilience",
+              "weight": 3.2,
+              "context": "s no dequeue timer expiry and no frontend timeout: the watchdog on the CFE image node only runs while buffers are queu"
+            },
+            {
+              "kind": "effect",
+              "term": "lower",
+              "family": "reduction",
+              "weight": 2.6,
+              "context": "last when another thread of the same process closes a lower-numbered descriptor between the opening of the config"
+            },
+            {
+              "kind": "evaluation",
+              "term": "reproduc",
+              "family": "experiment",
+              "weight": 3.0,
+              "context": "xie), kernel 6.18.50+rpt-rpi-2712, two IMX219 modules. Reproduced with the stock libcamera 0.7.2+rpt20261009-1 packages"
+            }
+          ],
+          "repository": "raspberrypi/libcamera",
+          "kindLabel": "Issue",
+          "location": "raspberrypi/libcamera / Issue #369",
+          "signalSummary": [
+            {
+              "kind": "domain",
+              "label": "기술 영역",
+              "terms": [
+                "pisp",
+                "pipeline handler",
+                "camera manager",
+                "latency",
+                "dispatch",
+                "fps",
+                "frame rate"
+              ]
+            },
+            {
+              "kind": "problem",
+              "label": "문제",
+              "terms": [
+                "timeout",
+                "stall"
+              ]
+            },
+            {
+              "kind": "mechanism",
+              "label": "메커니즘",
+              "terms": [
+                "watchdog"
+              ]
+            },
+            {
+              "kind": "effect",
+              "label": "효과",
+              "terms": [
+                "lower"
+              ]
+            },
+            {
+              "kind": "evaluation",
+              "label": "평가",
+              "terms": [
+                "reproduc"
               ]
             }
           ]
@@ -46427,8 +46736,8 @@
           "evidence_ids": [
             "ev_8e39881b2c46",
             "ev_8b986ae35bbe",
-            "ev_841b902d08f7",
-            "ev_68ecb41e3899"
+            "ev_6fdb0461287c",
+            "ev_841b902d08f7"
           ]
         }
       ],
@@ -46444,14 +46753,19 @@
           "count": 4
         },
         {
+          "kind": "issue",
+          "label": "Issue",
+          "count": 3
+        },
+        {
           "kind": "doc",
           "label": "문서",
           "count": 2
         },
         {
-          "kind": "issue",
-          "label": "Issue",
-          "count": 2
+          "kind": "pull_request",
+          "label": "Pull Request",
+          "count": 1
         }
       ]
     },
@@ -51488,7 +51802,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         }
       ],
       "evidence": [
@@ -63436,8 +63750,8 @@
         }
       ],
       "verdict": "accepted_with_reservations",
-      "status": "UPDATED",
-      "statusReason": "증거 수는 같지만 서술 내용이 바뀌었습니다.",
+      "status": "UNCHANGED",
+      "statusReason": "직전 스캔 이후 변화가 없습니다.",
       "timeline": [
         {
           "at": "2024-03-28T14:40:33Z",
@@ -63539,7 +63853,7 @@
       "firstSeenAt": "2024-03-28T14:40:33Z",
       "lastUpdatedAt": "2026-11-14T15:28:48Z",
       "typeLabel": "Patent 후보",
-      "statusLabel": "내용 변경",
+      "statusLabel": "변화 없음",
       "verdictLabel": "유보 조건부 통과",
       "topicLabel": "Camera Driver 계층",
       "mechanismLabel": "점진적 성능 저하 대응",
@@ -63576,7 +63890,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_039e3b905efe",
@@ -64792,7 +65106,7 @@
         },
         {
           "id": "cand_8024ee726221",
-          "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로"
+          "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로"
         },
         {
           "id": "cand_3b51353652cc",
@@ -66558,25 +66872,25 @@
     {
       "id": "cand_8024ee726221",
       "slug": "isp-resilience",
-      "title": "ISP 처리: 작성자가 직접 기록한 한계 대응을 위한 fallback 경로",
+      "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
       "type": "patent",
       "typeLabel": "Patent 후보",
-      "status": "UNCHANGED",
-      "statusLabel": "변화 없음",
+      "status": "STRENGTHENED",
+      "statusLabel": "근거 강화",
       "verdict": "accepted_with_reservations",
       "verdictLabel": "유보 조건부 통과",
       "topic": "isp",
       "topicLabel": "ISP 처리",
       "mechanismFamily": "resilience",
       "mechanismLabel": "점진적 성능 저하 대응",
-      "summary": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 작성자가 직접 기록한 한계 문제를 스스로 보고하고 있습니다.",
+      "summary": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 타이밍 편차 문제를 스스로 보고하고 있습니다.",
       "repositories": [
         "raspberrypi/libcamera"
       ],
-      "evidenceCount": 13,
+      "evidenceCount": 15,
       "scores": {
         "evidence_strength": {
-          "value": 86.0,
+          "value": 100.0,
           "label": "증거 강도"
         },
         "patent_potential": {
@@ -66592,7 +66906,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-10-28T22:43:07+01:00",
+      "lastUpdatedAt": "2026-11-22T11:29:17Z",
       "firstSeenAt": "2025-04-25T07:43:16Z"
     },
     {
@@ -67139,8 +67453,8 @@
       "title": "Camera Driver 계층: 작성자가 직접 기록한 한계 대응을 위한 watchdog 복구",
       "type": "patent",
       "typeLabel": "Patent 후보",
-      "status": "UPDATED",
-      "statusLabel": "내용 변경",
+      "status": "UNCHANGED",
+      "statusLabel": "변화 없음",
       "verdict": "accepted_with_reservations",
       "verdictLabel": "유보 조건부 통과",
       "topic": "camera-driver",
