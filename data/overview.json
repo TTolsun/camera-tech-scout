@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T03:45:00.126702+00:00",
+  "generatedAt": "2026-12-01T08:17:42.773139+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,16 +7,16 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-11-24T03:44:59.428035+00:00",
+  "lastScanTime": "2026-12-01T08:17:42.150700+00:00",
   "evidenceCount": 488,
   "candidateCount": 40,
   "counts": {
     "new": 0,
-    "strengthened": 1,
+    "strengthened": 0,
     "weakened": 0,
     "updated": 0,
     "needsVerification": 0,
-    "unchanged": 39,
+    "unchanged": 40,
     "patent": 29,
     "paper": 3,
     "patentAndPaper": 8,

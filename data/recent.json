@@ -1,47 +1,5 @@
 {
-  "changedCandidates": [
-    {
-      "id": "cand_8024ee726221",
-      "slug": "isp-resilience",
-      "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
-      "type": "patent",
-      "typeLabel": "Patent 후보",
-      "status": "STRENGTHENED",
-      "statusLabel": "근거 강화",
-      "verdict": "accepted_with_reservations",
-      "verdictLabel": "유보 조건부 통과",
-      "topic": "isp",
-      "topicLabel": "ISP 처리",
-      "mechanismFamily": "resilience",
-      "mechanismLabel": "점진적 성능 저하 대응",
-      "summary": "ISP 처리 영역의 코드가 fallback 경로 기법을 구현하고 있습니다. 그리고 해당 Repository는 타이밍 편차 문제를 스스로 보고하고 있습니다.",
-      "repositories": [
-        "raspberrypi/libcamera"
-      ],
-      "evidenceCount": 15,
-      "scores": {
-        "evidence_strength": {
-          "value": 100.0,
-          "label": "증거 강도"
-        },
-        "patent_potential": {
-          "value": 46.2,
-          "label": "Patent 가능성"
-        },
-        "paper_potential": {
-          "value": 36.0,
-          "label": "Paper 가능성"
-        },
-        "novelty_confidence": {
-          "value": 59.6,
-          "label": "Novelty Confidence (조사 우선순위)"
-        }
-      },
-      "lastUpdatedAt": "2026-11-22T11:29:17Z",
-      "firstSeenAt": "2025-04-25T07:43:16Z",
-      "statusReason": "증거가 13건에서 15건으로 늘었습니다."
-    }
-  ],
+  "changedCandidates": [],
   "recentEvidence": [
     {
       "id": "ev_592e06474e22",
@@ -58,7 +16,7 @@
       "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
       "snippet": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu",
       "url": "https://github.com/raspberrypi/libcamera/pull/370",
-      "observed_at": "2026-11-22T11:29:17Z",
+      "observed_at": "2026-11-24T10:25:39Z",
       "first_seen_commit": null,
       "first_seen_at": null,
       "signals": [

@@ -34578,7 +34578,7 @@
       "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
       "snippet": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu",
       "url": "https://github.com/raspberrypi/libcamera/pull/370",
-      "observed_at": "2026-11-22T11:29:17Z",
+      "observed_at": "2026-11-24T10:25:39Z",
       "first_seen_commit": null,
       "first_seen_at": null,
       "signals": [

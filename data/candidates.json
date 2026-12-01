@@ -44961,8 +44961,8 @@
         }
       ],
       "verdict": "accepted_with_reservations",
-      "status": "STRENGTHENED",
-      "statusReason": "증거가 13건에서 15건으로 늘었습니다.",
+      "status": "UNCHANGED",
+      "statusReason": "직전 스캔 이후 변화가 없습니다.",
       "timeline": [
         {
           "at": "2025-04-25T07:43:16Z",
@@ -45061,7 +45061,7 @@
           "url": "https://github.com/raspberrypi/libcamera/issues/369"
         },
         {
-          "at": "2026-11-22T11:29:17Z",
+          "at": "2026-11-24T10:25:39Z",
           "kind": "pull_request",
           "kindLabel": "Pull Request",
           "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
@@ -45070,9 +45070,9 @@
         }
       ],
       "firstSeenAt": "2025-04-25T07:43:16Z",
-      "lastUpdatedAt": "2026-11-22T11:29:17Z",
+      "lastUpdatedAt": "2026-11-24T10:25:39Z",
       "typeLabel": "Patent 후보",
-      "statusLabel": "근거 강화",
+      "statusLabel": "변화 없음",
       "verdictLabel": "유보 조건부 통과",
       "topicLabel": "ISP 처리",
       "mechanismLabel": "점진적 성능 저하 대응",
@@ -45593,7 +45593,7 @@
           "title": "pipeline: rpi: pisp: Check the oldest CFE job in tryRunPipeline()",
           "snippet": "leted again and nothing is logged, because the dequeue watchdog on the CFE image node only runs while buffers are queu",
           "url": "https://github.com/raspberrypi/libcamera/pull/370",
-          "observed_at": "2026-11-22T11:29:17Z",
+          "observed_at": "2026-11-24T10:25:39Z",
           "first_seen_commit": null,
           "first_seen_at": null,
           "signals": [
@@ -66875,8 +66875,8 @@
       "title": "ISP 처리: 타이밍 편차 대응을 위한 fallback 경로",
       "type": "patent",
       "typeLabel": "Patent 후보",
-      "status": "STRENGTHENED",
-      "statusLabel": "근거 강화",
+      "status": "UNCHANGED",
+      "statusLabel": "변화 없음",
       "verdict": "accepted_with_reservations",
       "verdictLabel": "유보 조건부 통과",
       "topic": "isp",
@@ -66906,7 +66906,7 @@
           "label": "Novelty Confidence (조사 우선순위)"
         }
       },
-      "lastUpdatedAt": "2026-11-22T11:29:17Z",
+      "lastUpdatedAt": "2026-11-24T10:25:39Z",
       "firstSeenAt": "2025-04-25T07:43:16Z"
     },
     {
