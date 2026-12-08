@@ -1,8 +1,8 @@
 {
   "runs": [
     {
-      "id": "run_20261201T081712Z",
-      "started_at": "2026-12-01T08:17:12.125247+00:00",
+      "id": "run_20261208T055655Z",
+      "started_at": "2026-12-08T05:56:56.001419+00:00",
       "finished_at": null,
       "mode": "live",
       "repositories": 0,
@@ -10,6 +10,43 @@
       "candidates": 0,
       "rejected": 0,
       "notes": null
+    },
+    {
+      "id": "run_20261201T081712Z",
+      "started_at": "2026-12-01T08:17:12.125247+00:00",
+      "finished_at": "2026-12-01T08:17:42.912493+00:00",
+      "mode": "live",
+      "repositories": 3,
+      "evidence": 488,
+      "candidates": 40,
+      "rejected": 2,
+      "notes": {
+        "mode": "live",
+        "warnings": [],
+        "engine": {
+          "enabled": true,
+          "reachable": false,
+          "runner": "hermes",
+          "scoutModel": "qwen",
+          "criticModel": "qwen",
+          "scoutTemperature": 0.3,
+          "criticTemperature": 0.0,
+          "baseUrl": "http://localhost:8000/v1",
+          "candidatesEnriched": 0,
+          "objectionsAdded": 0,
+          "claimsAccepted": 0,
+          "claimsDiscarded": 0,
+          "claimsOffLanguage": 0,
+          "failures": [
+            "endpoint probe failed: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/models (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+          ],
+          "note": "LLM은 증거를 새로 만들 수 없습니다. evidence id를 인용하지 않은 문장은 버립니다. Scout과 Critic은 같은 모델을 쓰지만 system prompt와 temperature가 다릅니다.",
+          "scoutEngine": "llm",
+          "criticEngine": "rules",
+          "skipped": true,
+          "skipReason": "엔드포인트에 접속할 수 없어 규칙 기반 결과를 그대로 유지했습니다."
+        }
+      }
     },
     {
       "id": "run_20261124T034421Z",
@@ -445,9 +482,9 @@
     }
   ],
   "currentRun": {
-    "id": "run_20261201T081712Z",
+    "id": "run_20261208T055655Z",
     "mode": "live",
-    "startedAt": "2026-12-01T08:17:12.112415+00:00",
+    "startedAt": "2026-12-08T05:56:55.993639+00:00",
     "dryRun": false,
     "repositories": 3,
     "evidence": 488,
@@ -486,7 +523,7 @@
       "default_branch": "HEAD",
       "head_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "last_scanned_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "last_scan_time": "2026-12-01T08:17:21.468464+00:00",
+      "last_scan_time": "2026-12-08T05:57:03.337107+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -504,7 +541,7 @@
         "image-quality"
       ],
       "description": "",
-      "stars": 51,
+      "stars": 54,
       "language": "C",
       "pushed_at": "2026-11-23T08:11:03Z"
     },
@@ -516,7 +553,7 @@
       "default_branch": "HEAD",
       "head_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
       "last_scanned_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
-      "last_scan_time": "2026-12-01T08:17:37.652203+00:00",
+      "last_scan_time": "2026-12-08T05:57:16.420751+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -534,9 +571,9 @@
         "debug-profiling"
       ],
       "description": "",
-      "stars": 493,
+      "stars": 495,
       "language": "C++",
-      "pushed_at": "2026-11-24T09:26:24Z"
+      "pushed_at": "2026-12-07T10:41:57Z"
     },
     {
       "full_name": "raspberrypi/libpisp",
@@ -544,13 +581,13 @@
       "name": "libpisp",
       "url": "https://github.com/raspberrypi/libpisp",
       "default_branch": "HEAD",
-      "head_sha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
-      "last_scanned_sha": "c77865739bbde5be918d5a7692c8a8050e0abc25",
-      "last_scan_time": "2026-12-01T08:17:42.150700+00:00",
+      "head_sha": "335795f54b43f89c377258e0f0a310a14193c770",
+      "last_scanned_sha": "335795f54b43f89c377258e0f0a310a14193c770",
+      "last_scan_time": "2026-12-08T05:57:22.870929+00:00",
       "scan_mode": "incremental",
       "status": "partial",
-      "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
-      "files_scanned": 0,
+      "status_detail": "incremental file scan over 3 changed paths",
+      "files_scanned": 3,
       "evidence_count": 19,
       "candidate_count": 0,
       "topics": [
@@ -561,7 +598,7 @@
       "description": "",
       "stars": 16,
       "language": "C++",
-      "pushed_at": "2026-11-09T14:02:55Z"
+      "pushed_at": "2026-12-04T15:33:51Z"
     }
   ]
 }

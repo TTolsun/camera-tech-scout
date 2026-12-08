@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:17:42.773139+00:00",
+  "generatedAt": "2026-12-08T05:57:23.258329+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,7 +7,7 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-12-01T08:17:42.150700+00:00",
+  "lastScanTime": "2026-12-08T05:57:22.870929+00:00",
   "evidenceCount": 488,
   "candidateCount": 40,
   "counts": {
