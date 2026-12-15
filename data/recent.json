@@ -2,6 +2,84 @@
   "changedCandidates": [],
   "recentEvidence": [
     {
+      "id": "ev_c30eebcc9a0d",
+      "org": "intel",
+      "repo": "ipu6-camera-hal",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #190",
+      "title": "Missing AIQB tuning for OV02C10 with module KBFC645 (Samsung Galaxy Book4 Pro, Meteor Lake / ipu6epmtl)",
+      "snippet": "shading (pink and green patches on plain walls) and is underexposed. The Windows driver for this laptop ships the matchin",
+      "url": "https://github.com/intel/ipu6-camera-hal/issues/190",
+      "observed_at": "2026-12-09T17:44:00Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "profil",
+          "family": "debug-profiling",
+          "weight": 2.2,
+          "context": "ut the slash, the HAL looks for `...ipu6epmtllibcamhal_profile.xml` and fails with `Failed to get libcamhal profile d"
+        },
+        {
+          "kind": "domain",
+          "term": "framerate",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "ile data`. **Minor findings** - `icamerasrc` ignores `framerate` in its caps and delivers roughly 39–43 fps. - The `ev"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "res `framerate` in its caps and delivers roughly 39–43 fps. - The `ev` property has no visible effect with this s"
+        },
+        {
+          "kind": "domain",
+          "term": "awb",
+          "family": "3a",
+          "weight": 3.2,
+          "context": "`ev` property has no visible effect with this sensor. `awb-shift-r/g/b` and the `fluorescent`/`video_conferencing"
+        },
+        {
+          "kind": "problem",
+          "term": "underexpos",
+          "family": "quality-defect",
+          "weight": 2.6,
+          "context": "shading (pink and green patches on plain walls) and is underexposed. The Windows driver for this laptop ships the matchin"
+        }
+      ],
+      "repository": "intel/ipu6-camera-hal",
+      "kindLabel": "Issue",
+      "location": "intel/ipu6-camera-hal / Issue #190",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "profil",
+            "framerate",
+            "fps",
+            "awb"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "underexpos"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_592e06474e22",
       "org": "raspberrypi",
       "repo": "libcamera",
@@ -5330,60 +5408,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "ev_965b1f314429",
-      "org": "raspberrypi",
-      "repo": "libcamera",
-      "kind": "code",
-      "path": "src/ipa/rkisp1/algorithms/wdr.cpp",
-      "symbol": "WideDynamicRange::prepare",
-      "symbol_kind": "function",
-      "line_start": 394,
-      "line_end": 445,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function WideDynamicRange::prepare",
-      "snippet": "\\copydoc libcamera::ipa::Algorithm::prepare",
-      "url": "https://github.com/raspberrypi/libcamera/blob/9fe1678b8ad5fbae875942b55b58ade23014194c/src/ipa/rkisp1/algorithms/wdr.cpp#L394-L445",
-      "observed_at": "2026-09-21T11:04:37+02:00",
-      "first_seen_commit": "974102049a41029ef2151931db1e24113ca5fe3f",
-      "first_seen_at": "2026-09-21T11:04:37+02:00",
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "ipa",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "\\copydoc libcamera::ipa::Algorithm::prepare"
-        },
-        {
-          "kind": "mechanism",
-          "term": "compensat",
-          "family": "calibration",
-          "weight": 3.4,
-          "context": "ls::WdrModeOff); /* Calculate how much EV we need to compensate with the WDR curve. */ double gain = context.activeSt"
-        }
-      ],
-      "repository": "raspberrypi/libcamera",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libcamera / src/ipa/rkisp1/algorithms/wdr.cpp / WideDynamicRange::prepare / L394-L445",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "ipa"
-          ]
-        },
-        {
-          "kind": "mechanism",
-          "label": "메커니즘",
-          "terms": [
-            "compensat"
-          ]
-        }
-      ]
     }
   ],
   "technologyChanges": [
@@ -5397,7 +5421,7 @@
     {
       "technology": "3a",
       "technologyLabel": "3A 제어",
-      "evidenceCount": 169,
+      "evidenceCount": 170,
       "candidateCount": 5,
       "newCandidates": 0
     },
@@ -5425,7 +5449,7 @@
     {
       "technology": "performance",
       "technologyLabel": "카메라 성능",
-      "evidenceCount": 56,
+      "evidenceCount": 58,
       "candidateCount": 3,
       "newCandidates": 0
     },

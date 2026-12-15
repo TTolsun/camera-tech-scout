@@ -221,8 +221,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 126,
-      "weight": 540.8,
+      "evidenceCount": 127,
+      "weight": 544.0,
       "crossRepository": true,
       "technologyLabel": "3A 제어",
       "problemLabels": [
@@ -406,6 +406,7 @@
       "problems": [
         "correctness",
         "known-limitation",
+        "quality-defect",
         "resource",
         "timing"
       ],
@@ -416,13 +417,14 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 45,
-      "weight": 145.6,
+      "evidenceCount": 46,
+      "weight": 150.8,
       "crossRepository": true,
       "technologyLabel": "카메라 성능",
       "problemLabels": [
         "프레임 정합성 결함",
         "작성자가 직접 기록한 한계",
+        "화질 결함",
         "자원 고갈",
         "타이밍 편차"
       ],
@@ -730,8 +732,8 @@
         "prediction",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 15,
-      "weight": 33.0,
+      "evidenceCount": 16,
+      "weight": 35.2,
       "crossRepository": true,
       "technologyLabel": "디버깅 및 프로파일링",
       "problemLabels": [
@@ -936,8 +938,8 @@
         "id": "org_24a62c6c065e",
         "type": "organization",
         "label": "intel",
-        "weight": 12.8,
-        "evidenceCount": 64,
+        "weight": 13.0,
+        "evidenceCount": 65,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -1038,8 +1040,8 @@
         "id": "rep_fc1020ab433f",
         "type": "repository",
         "label": "intel/ipu6-camera-hal",
-        "weight": 32.0,
-        "evidenceCount": 64,
+        "weight": 32.5,
+        "evidenceCount": 65,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -1099,9 +1101,6 @@
           "ev_415d06639861",
           "ev_6554df3bab2c",
           "ev_f5517e88c0d0",
-          "ev_ab05d8ba3398",
-          "ev_ff89906ad3d9",
-          "ev_3a4f2264af3c",
           "ev_0fe23d73cf79",
           "ev_01464433d3d8",
           "ev_3a10c9a62393",
@@ -1111,7 +1110,10 @@
           "ev_0bfb75ad7c9c",
           "ev_df3d5e87311c",
           "ev_fff34ebc2763",
-          "ev_1167668d44b7"
+          "ev_1167668d44b7",
+          "ev_ab05d8ba3398",
+          "ev_ff89906ad3d9",
+          "ev_3a4f2264af3c"
         ],
         "meta": {
           "org": "raspberrypi"
@@ -1537,8 +1539,8 @@
         "id": "com_db134b3d839d",
         "type": "component",
         "label": "(repository level)",
-        "weight": 11.0,
-        "evidenceCount": 11,
+        "weight": 12.0,
+        "evidenceCount": 12,
         "evidenceIds": [
           "ev_154e1f622091",
           "ev_15a35fc4107c",
@@ -1550,7 +1552,8 @@
           "ev_0e1b2868b92e",
           "ev_6c75b84c756e",
           "ev_57ba28d9bc76",
-          "ev_f01dec7e16ed"
+          "ev_f01dec7e16ed",
+          "ev_c30eebcc9a0d"
         ],
         "meta": {
           "repository": "intel/ipu6-camera-hal"
@@ -1716,12 +1719,12 @@
         "weight": 6.0,
         "evidenceCount": 6,
         "evidenceIds": [
-          "ev_ab05d8ba3398",
-          "ev_ff89906ad3d9",
-          "ev_3a4f2264af3c",
           "ev_0fe23d73cf79",
           "ev_3a10c9a62393",
-          "ev_fff34ebc2763"
+          "ev_fff34ebc2763",
+          "ev_ab05d8ba3398",
+          "ev_ff89906ad3d9",
+          "ev_3a4f2264af3c"
         ],
         "meta": {
           "repository": "raspberrypi/libpisp"
@@ -2253,8 +2256,8 @@
         "id": "tec_27d654440f87",
         "type": "technology",
         "label": "3a",
-        "weight": 540.8,
-        "evidenceCount": 126,
+        "weight": 544.0,
+        "evidenceCount": 127,
         "evidenceIds": [
           "ev_b8cd3c962099",
           "ev_3b1e81342642",
@@ -2268,6 +2271,7 @@
           "ev_8234eed7edbc",
           "ev_3ec05164abc3",
           "ev_2a5d6cdedcab",
+          "ev_c30eebcc9a0d",
           "ev_6427a4096a55",
           "ev_7a6238cdf021",
           "ev_1a32c101e3d9",
@@ -2294,8 +2298,7 @@
           "ev_1a71c9e886f6",
           "ev_2f5abc8cd59b",
           "ev_b96fd61a3b13",
-          "ev_e005934ce2c5",
-          "ev_06c06e1ebe3d"
+          "ev_e005934ce2c5"
         ],
         "meta": {}
       },
@@ -2453,8 +2456,8 @@
         "id": "tec_e73eb10d40b8",
         "type": "technology",
         "label": "performance",
-        "weight": 145.6,
-        "evidenceCount": 45,
+        "weight": 150.8,
+        "evidenceCount": 46,
         "evidenceIds": [
           "ev_10be601cc844",
           "ev_38ffda84c456",
@@ -2466,6 +2469,7 @@
           "ev_2b91d8ba1e9a",
           "ev_24fc32802ae6",
           "ev_57ba28d9bc76",
+          "ev_c30eebcc9a0d",
           "ev_80ed53b793be",
           "ev_8e39881b2c46",
           "ev_7e57d1dccfe0",
@@ -2494,8 +2498,7 @@
           "ev_a4c7a7132e29",
           "ev_fffa41803494",
           "ev_d29978eed46a",
-          "ev_b65e655ab862",
-          "ev_a764e14a9075"
+          "ev_b65e655ab862"
         ],
         "meta": {}
       },
@@ -2725,8 +2728,8 @@
         "id": "tec_4d5da716b921",
         "type": "technology",
         "label": "debug-profiling",
-        "weight": 33.0,
-        "evidenceCount": 15,
+        "weight": 35.2,
+        "evidenceCount": 16,
         "evidenceIds": [
           "ev_2ced31ed3348",
           "ev_ff800acecbf6",
@@ -2737,6 +2740,7 @@
           "ev_9525cda1c3df",
           "ev_f173a708238c",
           "ev_f01dec7e16ed",
+          "ev_c30eebcc9a0d",
           "ev_8ab83f0c3257",
           "ev_9e48b27b64c7",
           "ev_2a2f5174ff80",
@@ -2960,10 +2964,11 @@
         "id": "pro_f2d6234611e0",
         "type": "problem",
         "label": "quality-defect",
-        "weight": 46.8,
-        "evidenceCount": 18,
+        "weight": 49.4,
+        "evidenceCount": 19,
         "evidenceIds": [
           "ev_f173a708238c",
+          "ev_c30eebcc9a0d",
           "ev_c1788df48931",
           "ev_2c1f80500eec",
           "ev_028f64dcc1d9",
@@ -3785,8 +3790,8 @@
         "source": "org_24a62c6c065e",
         "target": "rep_fc1020ab433f",
         "type": "owns",
-        "weight": 64.0,
-        "evidenceCount": 64
+        "weight": 65.0,
+        "evidenceCount": 65
       },
       {
         "source": "rep_fc1020ab433f",
@@ -4380,8 +4385,8 @@
         "source": "rep_fc1020ab433f",
         "target": "com_db134b3d839d",
         "type": "contains",
-        "weight": 11.0,
-        "evidenceCount": 11
+        "weight": 12.0,
+        "evidenceCount": 12
       },
       {
         "source": "com_db134b3d839d",
@@ -4429,8 +4434,8 @@
         "source": "com_db134b3d839d",
         "target": "tec_e73eb10d40b8",
         "type": "implements",
-        "weight": 10.4,
-        "evidenceCount": 3
+        "weight": 15.6,
+        "evidenceCount": 4
       },
       {
         "source": "com_db134b3d839d",
@@ -4471,15 +4476,15 @@
         "source": "com_db134b3d839d",
         "target": "tec_4d5da716b921",
         "type": "implements",
-        "weight": 4.4,
-        "evidenceCount": 2
+        "weight": 6.6,
+        "evidenceCount": 3
       },
       {
         "source": "com_db134b3d839d",
         "target": "pro_f2d6234611e0",
         "type": "reports",
-        "weight": 2.6,
-        "evidenceCount": 1
+        "weight": 5.2,
+        "evidenceCount": 2
       },
       {
         "source": "com_db134b3d839d",
@@ -4535,6 +4540,13 @@
         "target": "tec_3c8c51a0ac35",
         "type": "implements",
         "weight": 3.0,
+        "evidenceCount": 1
+      },
+      {
+        "source": "com_db134b3d839d",
+        "target": "tec_27d654440f87",
+        "type": "implements",
+        "weight": 3.2,
         "evidenceCount": 1
       },
       {
@@ -8361,8 +8373,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 126,
-      "weight": 540.8,
+      "evidenceCount": 127,
+      "weight": 544.0,
       "crossRepository": true,
       "technologyLabel": "3A 제어",
       "problemLabels": [
@@ -8546,6 +8558,7 @@
       "problems": [
         "correctness",
         "known-limitation",
+        "quality-defect",
         "resource",
         "timing"
       ],
@@ -8556,13 +8569,14 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 45,
-      "weight": 145.6,
+      "evidenceCount": 46,
+      "weight": 150.8,
       "crossRepository": true,
       "technologyLabel": "카메라 성능",
       "problemLabels": [
         "프레임 정합성 결함",
         "작성자가 직접 기록한 한계",
+        "화질 결함",
         "자원 고갈",
         "타이밍 편차"
       ],
@@ -8870,8 +8884,8 @@
         "prediction",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 15,
-      "weight": 33.0,
+      "evidenceCount": 16,
+      "weight": 35.2,
       "crossRepository": true,
       "technologyLabel": "디버깅 및 프로파일링",
       "problemLabels": [

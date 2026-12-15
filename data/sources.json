@@ -11,11 +11,33 @@
       "maxRepositories": 12,
       "repositoriesListed": 48,
       "repositoriesSelected": [
-        "raspberrypi/libcamera",
-        "raspberrypi/libpisp"
+        "raspberrypi/libpisp",
+        "raspberrypi/libcamera"
       ],
       "listingAvailable": true,
       "selectedDetails": [
+        {
+          "fullName": "raspberrypi/libpisp",
+          "status": "partial",
+          "statusDetail": "incremental file scan over 4 changed paths",
+          "scanMode": "incremental",
+          "headSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
+          "lastScannedSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
+          "lastScanTime": "2026-12-15T13:39:44.657314+00:00",
+          "filesScanned": 3,
+          "evidenceCount": 19,
+          "candidateCount": 0,
+          "topics": [
+            "camera-driver",
+            "isp",
+            "memory-buffer"
+          ],
+          "topicLabels": [
+            "Camera Driver 계층",
+            "ISP 처리",
+            "Buffer 및 메모리 관리"
+          ]
+        },
         {
           "fullName": "raspberrypi/libcamera",
           "status": "partial",
@@ -23,7 +45,7 @@
           "scanMode": "incremental",
           "headSha": "670581c2f85fed5b4596bc19275748a7b8316579",
           "lastScannedSha": "670581c2f85fed5b4596bc19275748a7b8316579",
-          "lastScanTime": "2026-12-08T05:57:16.420751+00:00",
+          "lastScanTime": "2026-12-15T13:39:37.601831+00:00",
           "filesScanned": 0,
           "evidenceCount": 405,
           "candidateCount": 0,
@@ -46,28 +68,6 @@
             "Camera Pipeline",
             "Computational Photography",
             "디버깅 및 프로파일링"
-          ]
-        },
-        {
-          "fullName": "raspberrypi/libpisp",
-          "status": "partial",
-          "statusDetail": "incremental file scan over 3 changed paths",
-          "scanMode": "incremental",
-          "headSha": "335795f54b43f89c377258e0f0a310a14193c770",
-          "lastScannedSha": "335795f54b43f89c377258e0f0a310a14193c770",
-          "lastScanTime": "2026-12-08T05:57:22.870929+00:00",
-          "filesScanned": 3,
-          "evidenceCount": 19,
-          "candidateCount": 0,
-          "topics": [
-            "camera-driver",
-            "isp",
-            "memory-buffer"
-          ],
-          "topicLabels": [
-            "Camera Driver 계층",
-            "ISP 처리",
-            "Buffer 및 메모리 관리"
           ]
         }
       ]
@@ -95,9 +95,9 @@
       "scanMode": "incremental",
       "headSha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "lastScannedSha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "lastScanTime": "2026-12-08T05:57:03.337107+00:00",
+      "lastScanTime": "2026-12-15T13:39:23.717037+00:00",
       "filesScanned": 0,
-      "evidenceCount": 64,
+      "evidenceCount": 65,
       "candidateCount": 0,
       "topics": [
         "3a",
@@ -142,7 +142,7 @@
       "scanMode": "incremental",
       "headSha": "670581c2f85fed5b4596bc19275748a7b8316579",
       "lastScannedSha": "670581c2f85fed5b4596bc19275748a7b8316579",
-      "lastScanTime": "2026-12-08T05:57:16.420751+00:00",
+      "lastScanTime": "2026-12-15T13:39:37.601831+00:00",
       "filesScanned": 0,
       "evidenceCount": 405,
       "candidateCount": 0,
@@ -181,14 +181,14 @@
       "language": "C++",
       "defaultBranch": "main",
       "analysisBranch": "HEAD",
-      "pushedAt": "2026-12-04T15:33:51Z",
+      "pushedAt": "2026-12-14T11:49:48Z",
       "archived": false,
       "status": "partial",
-      "statusDetail": "incremental file scan over 3 changed paths",
+      "statusDetail": "incremental file scan over 4 changed paths",
       "scanMode": "incremental",
-      "headSha": "335795f54b43f89c377258e0f0a310a14193c770",
-      "lastScannedSha": "335795f54b43f89c377258e0f0a310a14193c770",
-      "lastScanTime": "2026-12-08T05:57:22.870929+00:00",
+      "headSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
+      "lastScannedSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
+      "lastScanTime": "2026-12-15T13:39:44.657314+00:00",
       "filesScanned": 3,
       "evidenceCount": 19,
       "candidateCount": 0,

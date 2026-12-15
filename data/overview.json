@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:57:23.258329+00:00",
+  "generatedAt": "2026-12-15T13:39:45.094994+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,8 +7,8 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-12-08T05:57:22.870929+00:00",
-  "evidenceCount": 488,
+  "lastScanTime": "2026-12-15T13:39:44.657314+00:00",
+  "evidenceCount": 489,
   "candidateCount": 40,
   "counts": {
     "new": 0,
@@ -37,7 +37,7 @@
     {
       "kind": "issue",
       "label": "Issue",
-      "count": 38
+      "count": 39
     },
     {
       "kind": "doc",
@@ -401,7 +401,7 @@
     {
       "technology": "3a",
       "technologyLabel": "3A 제어",
-      "evidenceCount": 169,
+      "evidenceCount": 170,
       "candidateCount": 5,
       "newCandidates": 0
     },
@@ -429,7 +429,7 @@
     {
       "technology": "performance",
       "technologyLabel": "카메라 성능",
-      "evidenceCount": 56,
+      "evidenceCount": 58,
       "candidateCount": 3,
       "newCandidates": 0
     },

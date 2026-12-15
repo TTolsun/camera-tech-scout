@@ -4514,6 +4514,84 @@
       ]
     },
     {
+      "id": "ev_c30eebcc9a0d",
+      "org": "intel",
+      "repo": "ipu6-camera-hal",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #190",
+      "title": "Missing AIQB tuning for OV02C10 with module KBFC645 (Samsung Galaxy Book4 Pro, Meteor Lake / ipu6epmtl)",
+      "snippet": "shading (pink and green patches on plain walls) and is underexposed. The Windows driver for this laptop ships the matchin",
+      "url": "https://github.com/intel/ipu6-camera-hal/issues/190",
+      "observed_at": "2026-12-09T17:44:00Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "profil",
+          "family": "debug-profiling",
+          "weight": 2.2,
+          "context": "ut the slash, the HAL looks for `...ipu6epmtllibcamhal_profile.xml` and fails with `Failed to get libcamhal profile d"
+        },
+        {
+          "kind": "domain",
+          "term": "framerate",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "ile data`. **Minor findings** - `icamerasrc` ignores `framerate` in its caps and delivers roughly 39–43 fps. - The `ev"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "res `framerate` in its caps and delivers roughly 39–43 fps. - The `ev` property has no visible effect with this s"
+        },
+        {
+          "kind": "domain",
+          "term": "awb",
+          "family": "3a",
+          "weight": 3.2,
+          "context": "`ev` property has no visible effect with this sensor. `awb-shift-r/g/b` and the `fluorescent`/`video_conferencing"
+        },
+        {
+          "kind": "problem",
+          "term": "underexpos",
+          "family": "quality-defect",
+          "weight": 2.6,
+          "context": "shading (pink and green patches on plain walls) and is underexposed. The Windows driver for this laptop ships the matchin"
+        }
+      ],
+      "repository": "intel/ipu6-camera-hal",
+      "kindLabel": "Issue",
+      "location": "intel/ipu6-camera-hal / Issue #190",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "profil",
+            "framerate",
+            "fps",
+            "awb"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "underexpos"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_80ed53b793be",
       "org": "raspberrypi",
       "repo": "libcamera",
@@ -35234,176 +35312,6 @@
       ]
     },
     {
-      "id": "ev_ab05d8ba3398",
-      "org": "raspberrypi",
-      "repo": "libpisp",
-      "kind": "code",
-      "path": "src/libpisp/backend/backend_default_config.cpp",
-      "symbol": "initialise_debin",
-      "symbol_kind": "function",
-      "line_start": 70,
-      "line_end": 80,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function initialise_debin",
-      "snippet": "m_coefs) throw std::runtime_error(\"Debin filter size mismatch\"); memcpy(debin.coeffs, coefs.data(), sizeof(debin.c",
-      "url": "https://github.com/raspberrypi/libpisp/blob/f8a5eb2af4c5dea76442785ef42b2fb1aa9e62f9/src/libpisp/backend/backend_default_config.cpp#L70-L80",
-      "observed_at": null,
-      "first_seen_commit": null,
-      "first_seen_at": null,
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "pisp",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "initialise debin void initialise_debin(pisp_be_debin_config &debin, const json &root) { constexpr"
-        },
-        {
-          "kind": "problem",
-          "term": "mismatch",
-          "family": "correctness",
-          "weight": 3.0,
-          "context": "m_coefs) throw std::runtime_error(\"Debin filter size mismatch\"); memcpy(debin.coeffs, coefs.data(), sizeof(debin.c"
-        }
-      ],
-      "repository": "raspberrypi/libpisp",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libpisp / src/libpisp/backend/backend_default_config.cpp / initialise_debin / L70-L80",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "pisp"
-          ]
-        },
-        {
-          "kind": "problem",
-          "label": "문제",
-          "terms": [
-            "mismatch"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ev_ff89906ad3d9",
-      "org": "raspberrypi",
-      "repo": "libpisp",
-      "kind": "code",
-      "path": "src/libpisp/backend/backend_default_config.cpp",
-      "symbol": "read_resample",
-      "symbol_kind": "function",
-      "line_start": 136,
-      "line_end": 174,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function read_resample",
-      "snippet": "num_coefs) throw std::runtime_error(\"read_resample: Incorrect number of filter coefficients\"); memcpy(r.coef, coe",
-      "url": "https://github.com/raspberrypi/libpisp/blob/f8a5eb2af4c5dea76442785ef42b2fb1aa9e62f9/src/libpisp/backend/backend_default_config.cpp#L136-L174",
-      "observed_at": null,
-      "first_seen_commit": null,
-      "first_seen_at": null,
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "pisp",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "or (auto const &[name, filter] : filters.items()) { pisp_be_resample_config r; constexpr unsigned int num_coe"
-        },
-        {
-          "kind": "problem",
-          "term": "incorrect",
-          "family": "correctness",
-          "weight": 3.0,
-          "context": "num_coefs) throw std::runtime_error(\"read_resample: Incorrect number of filter coefficients\"); memcpy(r.coef, coe"
-        }
-      ],
-      "repository": "raspberrypi/libpisp",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libpisp / src/libpisp/backend/backend_default_config.cpp / read_resample / L136-L174",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "pisp"
-          ]
-        },
-        {
-          "kind": "problem",
-          "label": "문제",
-          "terms": [
-            "incorrect"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ev_3a4f2264af3c",
-      "org": "raspberrypi",
-      "repo": "libpisp",
-      "kind": "code",
-      "path": "src/libpisp/backend/backend_default_config.cpp",
-      "symbol": "read_ycbcr",
-      "symbol_kind": "function",
-      "line_start": 232,
-      "line_end": 265,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function read_ycbcr",
-      "snippet": "size() != 9) throw std::runtime_error(\"read_ycbcr: Incorrect number of matrix coefficients\"); memcpy(ccm.coeffs,",
-      "url": "https://github.com/raspberrypi/libpisp/blob/f8a5eb2af4c5dea76442785ef42b2fb1aa9e62f9/src/libpisp/backend/backend_default_config.cpp#L232-L265",
-      "observed_at": null,
-      "first_seen_commit": null,
-      "first_seen_at": null,
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "pisp",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "(auto &key : keys) { auto &matrix = enc[key]; pisp_be_ccm_config ccm; auto coeffs = matrix[\"coeffs\"]."
-        },
-        {
-          "kind": "domain",
-          "term": "ccm",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "key : keys) { auto &matrix = enc[key]; pisp_be_ccm_config ccm; auto coeffs = matrix[\"coeffs\"].get<std"
-        },
-        {
-          "kind": "problem",
-          "term": "incorrect",
-          "family": "correctness",
-          "weight": 3.0,
-          "context": "size() != 9) throw std::runtime_error(\"read_ycbcr: Incorrect number of matrix coefficients\"); memcpy(ccm.coeffs,"
-        }
-      ],
-      "repository": "raspberrypi/libpisp",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libpisp / src/libpisp/backend/backend_default_config.cpp / read_ycbcr / L232-L265",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "pisp",
-            "ccm"
-          ]
-        },
-        {
-          "kind": "problem",
-          "label": "문제",
-          "terms": [
-            "incorrect"
-          ]
-        }
-      ]
-    },
-    {
       "id": "ev_0fe23d73cf79",
       "org": "raspberrypi",
       "repo": "libpisp",
@@ -36012,13 +35920,183 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ev_ab05d8ba3398",
+      "org": "raspberrypi",
+      "repo": "libpisp",
+      "kind": "code",
+      "path": "src/libpisp/backend/backend_default_config.cpp",
+      "symbol": "initialise_debin",
+      "symbol_kind": "function",
+      "line_start": 70,
+      "line_end": 80,
+      "commit_sha": null,
+      "ref": null,
+      "title": "function initialise_debin",
+      "snippet": "m_coefs) throw std::runtime_error(\"Debin filter size mismatch\"); memcpy(debin.coeffs, coefs.data(), sizeof(debin.c",
+      "url": "https://github.com/raspberrypi/libpisp/blob/db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153/src/libpisp/backend/backend_default_config.cpp#L70-L80",
+      "observed_at": null,
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "void initialise_debin(pisp_be_debin_config &debin, const json &root)"
+        },
+        {
+          "kind": "problem",
+          "term": "mismatch",
+          "family": "correctness",
+          "weight": 3.0,
+          "context": "m_coefs) throw std::runtime_error(\"Debin filter size mismatch\"); memcpy(debin.coeffs, coefs.data(), sizeof(debin.c"
+        }
+      ],
+      "repository": "raspberrypi/libpisp",
+      "kindLabel": "Source Code",
+      "location": "raspberrypi/libpisp / src/libpisp/backend/backend_default_config.cpp / initialise_debin / L70-L80",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_ff89906ad3d9",
+      "org": "raspberrypi",
+      "repo": "libpisp",
+      "kind": "code",
+      "path": "src/libpisp/backend/backend_default_config.cpp",
+      "symbol": "read_resample",
+      "symbol_kind": "function",
+      "line_start": 134,
+      "line_end": 172,
+      "commit_sha": null,
+      "ref": null,
+      "title": "function read_resample",
+      "snippet": "num_coefs) throw std::runtime_error(\"read_resample: Incorrect number of filter coefficients\"); memcpy(r.coef, coe",
+      "url": "https://github.com/raspberrypi/libpisp/blob/db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153/src/libpisp/backend/backend_default_config.cpp#L134-L172",
+      "observed_at": null,
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "or (auto const &[name, filter] : filters.items()) { pisp_be_resample_config r; constexpr unsigned int num_coe"
+        },
+        {
+          "kind": "problem",
+          "term": "incorrect",
+          "family": "correctness",
+          "weight": 3.0,
+          "context": "num_coefs) throw std::runtime_error(\"read_resample: Incorrect number of filter coefficients\"); memcpy(r.coef, coe"
+        }
+      ],
+      "repository": "raspberrypi/libpisp",
+      "kindLabel": "Source Code",
+      "location": "raspberrypi/libpisp / src/libpisp/backend/backend_default_config.cpp / read_resample / L134-L172",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "incorrect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_3a4f2264af3c",
+      "org": "raspberrypi",
+      "repo": "libpisp",
+      "kind": "code",
+      "path": "src/libpisp/backend/backend_default_config.cpp",
+      "symbol": "read_ycbcr",
+      "symbol_kind": "function",
+      "line_start": 230,
+      "line_end": 263,
+      "commit_sha": null,
+      "ref": null,
+      "title": "function read_ycbcr",
+      "snippet": "size() != 9) throw std::runtime_error(\"read_ycbcr: Incorrect number of matrix coefficients\"); memcpy(ccm.coeffs,",
+      "url": "https://github.com/raspberrypi/libpisp/blob/db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153/src/libpisp/backend/backend_default_config.cpp#L230-L263",
+      "observed_at": null,
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "(auto &key : keys) { auto &matrix = enc[key]; pisp_be_ccm_config ccm; auto coeffs = matrix[\"coeffs\"]."
+        },
+        {
+          "kind": "domain",
+          "term": "ccm",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "key : keys) { auto &matrix = enc[key]; pisp_be_ccm_config ccm; auto coeffs = matrix[\"coeffs\"].get<std"
+        },
+        {
+          "kind": "problem",
+          "term": "incorrect",
+          "family": "correctness",
+          "weight": 3.0,
+          "context": "size() != 9) throw std::runtime_error(\"read_ycbcr: Incorrect number of matrix coefficients\"); memcpy(ccm.coeffs,"
+        }
+      ],
+      "repository": "raspberrypi/libpisp",
+      "kindLabel": "Source Code",
+      "location": "raspberrypi/libpisp / src/libpisp/backend/backend_default_config.cpp / read_ycbcr / L230-L263",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "ccm"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "incorrect"
+          ]
+        }
+      ]
     }
   ],
   "counts": {
-    "total": 488,
+    "total": 489,
     "byKind": {
       "code": 336,
-      "issue": 38,
+      "issue": 39,
       "commit": 78,
       "pull_request": 14,
       "doc": 18,
@@ -36026,7 +36104,7 @@
       "release": 1
     },
     "byRepository": {
-      "intel/ipu6-camera-hal": 64,
+      "intel/ipu6-camera-hal": 65,
       "raspberrypi/libcamera": 405,
       "raspberrypi/libpisp": 19
     }
