@@ -4592,6 +4592,60 @@
       ]
     },
     {
+      "id": "ev_318dd6418b90",
+      "org": "intel",
+      "repo": "ipu6-camera-hal",
+      "kind": "pull_request",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "PR #191",
+      "title": "acpi: Add PORT auto discovery for acpi enumerated devices and subscribe SoF from Video Node",
+      "snippet": "the SoF event from video node, rather than relying on hardcoded vc id in xml file.",
+      "url": "https://github.com/intel/ipu6-camera-hal/pull/191",
+      "observed_at": "2026-12-21T09:39:18Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "sof",
+          "family": "sensor-sync",
+          "weight": 3.6,
+          "context": "to discovery for acpi enumerated devices and subscribe SoF from Video Node Add acpiDiscover tag in xml to allow a"
+        },
+        {
+          "kind": "problem",
+          "term": "hardcoded",
+          "family": "known-limitation",
+          "weight": 2.4,
+          "context": "the SoF event from video node, rather than relying on hardcoded vc id in xml file."
+        }
+      ],
+      "repository": "intel/ipu6-camera-hal",
+      "kindLabel": "Pull Request",
+      "location": "intel/ipu6-camera-hal / PR #191",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "sof"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "hardcoded"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_80ed53b793be",
       "org": "raspberrypi",
       "repo": "libcamera",
@@ -36093,18 +36147,18 @@
     }
   ],
   "counts": {
-    "total": 489,
+    "total": 490,
     "byKind": {
       "code": 336,
       "issue": 39,
       "commit": 78,
-      "pull_request": 14,
+      "pull_request": 15,
       "doc": 18,
       "config": 3,
       "release": 1
     },
     "byRepository": {
-      "intel/ipu6-camera-hal": 65,
+      "intel/ipu6-camera-hal": 66,
       "raspberrypi/libcamera": 405,
       "raspberrypi/libpisp": 19
     }

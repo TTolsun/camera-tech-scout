@@ -8,12 +8,12 @@
       "default_branch": "HEAD",
       "head_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "last_scanned_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "last_scan_time": "2026-12-15T13:39:23.717037+00:00",
+      "last_scan_time": "2026-12-21T23:59:13.001830+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
       "files_scanned": 0,
-      "evidence_count": 65,
+      "evidence_count": 66,
       "candidate_count": 0,
       "topics": [
         "3a",
@@ -26,7 +26,7 @@
         "image-quality"
       ],
       "description": "",
-      "stars": 54,
+      "stars": 53,
       "language": "C",
       "pushed_at": "2026-11-23T08:11:03Z",
       "topicLabels": [
@@ -39,7 +39,7 @@
         "디버깅 및 프로파일링",
         "화질"
       ],
-      "evidenceCount": 65,
+      "evidenceCount": 66,
       "candidateCount": 31
     },
     {
@@ -50,7 +50,7 @@
       "default_branch": "HEAD",
       "head_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
       "last_scanned_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
-      "last_scan_time": "2026-12-15T13:39:37.601831+00:00",
+      "last_scan_time": "2026-12-21T23:59:32.951640+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -92,11 +92,11 @@
       "default_branch": "HEAD",
       "head_sha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
       "last_scanned_sha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
-      "last_scan_time": "2026-12-15T13:39:44.657314+00:00",
+      "last_scan_time": "2026-12-21T23:59:37.620915+00:00",
       "scan_mode": "incremental",
       "status": "partial",
-      "status_detail": "incremental file scan over 4 changed paths",
-      "files_scanned": 3,
+      "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
+      "files_scanned": 0,
       "evidence_count": 19,
       "candidate_count": 0,
       "topics": [

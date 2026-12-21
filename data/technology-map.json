@@ -768,8 +768,8 @@
         "prediction",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 13,
-      "weight": 50.4,
+      "evidenceCount": 14,
+      "weight": 54.0,
       "crossRepository": true,
       "technologyLabel": "Sensor 동기화",
       "problemLabels": [
@@ -938,8 +938,8 @@
         "id": "org_24a62c6c065e",
         "type": "organization",
         "label": "intel",
-        "weight": 13.0,
-        "evidenceCount": 65,
+        "weight": 13.2,
+        "evidenceCount": 66,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -1040,8 +1040,8 @@
         "id": "rep_fc1020ab433f",
         "type": "repository",
         "label": "intel/ipu6-camera-hal",
-        "weight": 32.5,
-        "evidenceCount": 65,
+        "weight": 33.0,
+        "evidenceCount": 66,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_b8cd3c962099",
@@ -1539,8 +1539,8 @@
         "id": "com_db134b3d839d",
         "type": "component",
         "label": "(repository level)",
-        "weight": 12.0,
-        "evidenceCount": 12,
+        "weight": 13.0,
+        "evidenceCount": 13,
         "evidenceIds": [
           "ev_154e1f622091",
           "ev_15a35fc4107c",
@@ -1553,7 +1553,8 @@
           "ev_6c75b84c756e",
           "ev_57ba28d9bc76",
           "ev_f01dec7e16ed",
-          "ev_c30eebcc9a0d"
+          "ev_c30eebcc9a0d",
+          "ev_318dd6418b90"
         ],
         "meta": {
           "repository": "intel/ipu6-camera-hal"
@@ -2683,14 +2684,15 @@
         "id": "tec_d821cb73680b",
         "type": "technology",
         "label": "sensor-sync",
-        "weight": 50.4,
-        "evidenceCount": 13,
+        "weight": 54.0,
+        "evidenceCount": 14,
         "evidenceIds": [
           "ev_faf3ec3dfca5",
           "ev_afaeca41ba84",
           "ev_4f5dca025205",
           "ev_2b91d8ba1e9a",
           "ev_24fc32802ae6",
+          "ev_318dd6418b90",
           "ev_3e08e06114b5",
           "ev_aef63d48175f",
           "ev_e40d3435b666",
@@ -2827,8 +2829,8 @@
         "id": "pro_3cfb6c512875",
         "type": "problem",
         "label": "known-limitation",
-        "weight": 240.0,
-        "evidenceCount": 99,
+        "weight": 242.4,
+        "evidenceCount": 100,
         "evidenceIds": [
           "ev_96bf68e94531",
           "ev_3a1a97c6c78b",
@@ -2841,6 +2843,7 @@
           "ev_262bb2242057",
           "ev_24fc32802ae6",
           "ev_f01dec7e16ed",
+          "ev_318dd6418b90",
           "ev_6427a4096a55",
           "ev_344f4e9cc4be",
           "ev_5269b98389ca",
@@ -2868,8 +2871,7 @@
           "ev_e203d77a59c0",
           "ev_7f3753fb2ba5",
           "ev_78e66a0e388b",
-          "ev_409a4cad9d6c",
-          "ev_0dcfbca21928"
+          "ev_409a4cad9d6c"
         ],
         "meta": {}
       },
@@ -3790,8 +3792,8 @@
         "source": "org_24a62c6c065e",
         "target": "rep_fc1020ab433f",
         "type": "owns",
-        "weight": 65.0,
-        "evidenceCount": 65
+        "weight": 66.0,
+        "evidenceCount": 66
       },
       {
         "source": "rep_fc1020ab433f",
@@ -4385,8 +4387,8 @@
         "source": "rep_fc1020ab433f",
         "target": "com_db134b3d839d",
         "type": "contains",
-        "weight": 12.0,
-        "evidenceCount": 12
+        "weight": 13.0,
+        "evidenceCount": 13
       },
       {
         "source": "com_db134b3d839d",
@@ -4448,8 +4450,8 @@
         "source": "com_db134b3d839d",
         "target": "tec_d821cb73680b",
         "type": "implements",
-        "weight": 7.2,
-        "evidenceCount": 2
+        "weight": 10.8,
+        "evidenceCount": 3
       },
       {
         "source": "com_db134b3d839d",
@@ -4469,8 +4471,8 @@
         "source": "com_db134b3d839d",
         "target": "pro_3cfb6c512875",
         "type": "reports",
-        "weight": 4.8,
-        "evidenceCount": 2
+        "weight": 7.2,
+        "evidenceCount": 3
       },
       {
         "source": "com_db134b3d839d",
@@ -8920,8 +8922,8 @@
         "prediction",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 13,
-      "weight": 50.4,
+      "evidenceCount": 14,
+      "weight": 54.0,
       "crossRepository": true,
       "technologyLabel": "Sensor 동기화",
       "problemLabels": [

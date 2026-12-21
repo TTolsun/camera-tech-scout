@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:39:45.094994+00:00",
+  "generatedAt": "2026-12-21T23:59:38.316861+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,8 +7,8 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-12-15T13:39:44.657314+00:00",
-  "evidenceCount": 489,
+  "lastScanTime": "2026-12-21T23:59:37.620915+00:00",
+  "evidenceCount": 490,
   "candidateCount": 40,
   "counts": {
     "new": 0,
@@ -47,7 +47,7 @@
     {
       "kind": "pull_request",
       "label": "Pull Request",
-      "count": 14
+      "count": 15
     },
     {
       "kind": "config",

@@ -2,6 +2,60 @@
   "changedCandidates": [],
   "recentEvidence": [
     {
+      "id": "ev_318dd6418b90",
+      "org": "intel",
+      "repo": "ipu6-camera-hal",
+      "kind": "pull_request",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "PR #191",
+      "title": "acpi: Add PORT auto discovery for acpi enumerated devices and subscribe SoF from Video Node",
+      "snippet": "the SoF event from video node, rather than relying on hardcoded vc id in xml file.",
+      "url": "https://github.com/intel/ipu6-camera-hal/pull/191",
+      "observed_at": "2026-12-21T09:39:18Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "sof",
+          "family": "sensor-sync",
+          "weight": 3.6,
+          "context": "to discovery for acpi enumerated devices and subscribe SoF from Video Node Add acpiDiscover tag in xml to allow a"
+        },
+        {
+          "kind": "problem",
+          "term": "hardcoded",
+          "family": "known-limitation",
+          "weight": 2.4,
+          "context": "the SoF event from video node, rather than relying on hardcoded vc id in xml file."
+        }
+      ],
+      "repository": "intel/ipu6-camera-hal",
+      "kindLabel": "Pull Request",
+      "location": "intel/ipu6-camera-hal / PR #191",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "sof"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "hardcoded"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_c30eebcc9a0d",
       "org": "intel",
       "repo": "ipu6-camera-hal",
@@ -5351,60 +5405,6 @@
           "terms": [
             "guarantee",
             "lower"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ev_d2f5a28e5eca",
-      "org": "raspberrypi",
-      "repo": "libcamera",
-      "kind": "code",
-      "path": "src/ipa/rkisp1/algorithms/wdr.cpp",
-      "symbol": "WideDynamicRange::init",
-      "symbol_kind": "function",
-      "line_start": 112,
-      "line_end": 163,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function WideDynamicRange::init",
-      "snippet": "\\copydoc libcamera::ipa::Algorithm::init",
-      "url": "https://github.com/raspberrypi/libcamera/blob/9fe1678b8ad5fbae875942b55b58ade23014194c/src/ipa/rkisp1/algorithms/wdr.cpp#L112-L163",
-      "observed_at": "2026-09-21T11:04:37+02:00",
-      "first_seen_commit": "974102049a41029ef2151931db1e24113ca5fe3f",
-      "first_seen_at": "2026-09-21T11:04:37+02:00",
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "ipa",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "\\copydoc libcamera::ipa::Algorithm::init"
-        },
-        {
-          "kind": "mechanism",
-          "term": "compensat",
-          "family": "calibration",
-          "weight": 3.4,
-          "context": "applyCompensationLinear(1.0, 0.0);"
-        }
-      ],
-      "repository": "raspberrypi/libcamera",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libcamera / src/ipa/rkisp1/algorithms/wdr.cpp / WideDynamicRange::init / L112-L163",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "ipa"
-          ]
-        },
-        {
-          "kind": "mechanism",
-          "label": "메커니즘",
-          "terms": [
-            "compensat"
           ]
         }
       ]
