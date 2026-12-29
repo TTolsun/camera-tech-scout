@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:59:38.316861+00:00",
+  "generatedAt": "2026-12-29T01:26:45.401039+00:00",
   "dryRun": false,
   "organizationCount": 2,
   "organizations": [
@@ -7,8 +7,8 @@
     "raspberrypi"
   ],
   "repositoryCount": 3,
-  "lastScanTime": "2026-12-21T23:59:37.620915+00:00",
-  "evidenceCount": 490,
+  "lastScanTime": "2026-12-29T01:26:44.784740+00:00",
+  "evidenceCount": 491,
   "candidateCount": 40,
   "counts": {
     "new": 0,
@@ -37,7 +37,7 @@
     {
       "kind": "issue",
       "label": "Issue",
-      "count": 39
+      "count": 40
     },
     {
       "kind": "doc",
@@ -394,7 +394,7 @@
     {
       "technology": "isp",
       "technologyLabel": "ISP 처리",
-      "evidenceCount": 485,
+      "evidenceCount": 486,
       "candidateCount": 8,
       "newCandidates": 0
     },
@@ -429,14 +429,14 @@
     {
       "technology": "performance",
       "technologyLabel": "카메라 성능",
-      "evidenceCount": 58,
+      "evidenceCount": 59,
       "candidateCount": 3,
       "newCandidates": 0
     },
     {
       "technology": "memory-buffer",
       "technologyLabel": "Buffer 및 메모리 관리",
-      "evidenceCount": 44,
+      "evidenceCount": 45,
       "candidateCount": 3,
       "newCandidates": 0
     },

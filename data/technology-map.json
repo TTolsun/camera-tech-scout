@@ -27,8 +27,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 271,
-      "weight": 1455.0,
+      "evidenceCount": 272,
+      "weight": 1458.0,
       "crossRepository": true,
       "technologyLabel": "ISP 처리",
       "problemLabels": [
@@ -401,7 +401,8 @@
       "technology": "performance",
       "repositories": [
         "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
+        "raspberrypi/libcamera",
+        "raspberrypi/libpisp"
       ],
       "problems": [
         "correctness",
@@ -417,8 +418,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 46,
-      "weight": 150.8,
+      "evidenceCount": 47,
+      "weight": 153.4,
       "crossRepository": true,
       "technologyLabel": "카메라 성능",
       "problemLabels": [
@@ -478,8 +479,8 @@
         "scheduling-mechanism",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 35,
-      "weight": 132.0,
+      "evidenceCount": 36,
+      "weight": 135.0,
       "crossRepository": true,
       "technologyLabel": "Buffer 및 메모리 관리",
       "problemLabels": [
@@ -888,8 +889,8 @@
         "id": "org_0a28693c6218",
         "type": "organization",
         "label": "raspberrypi",
-        "weight": 84.8,
-        "evidenceCount": 424,
+        "weight": 85.0,
+        "evidenceCount": 425,
         "evidenceIds": [
           "ev_80ed53b793be",
           "ev_674f01781504",
@@ -1092,8 +1093,8 @@
         "id": "rep_e9e93b429bd2",
         "type": "repository",
         "label": "raspberrypi/libpisp",
-        "weight": 9.5,
-        "evidenceCount": 19,
+        "weight": 10.0,
+        "evidenceCount": 20,
         "evidenceIds": [
           "ev_3b8607c3ed91",
           "ev_2e0ad58a8c12",
@@ -1113,7 +1114,8 @@
           "ev_1167668d44b7",
           "ev_ab05d8ba3398",
           "ev_ff89906ad3d9",
-          "ev_3a4f2264af3c"
+          "ev_3a4f2264af3c",
+          "ev_8b5ae509dda4"
         ],
         "meta": {
           "org": "raspberrypi"
@@ -1865,6 +1867,22 @@
         }
       },
       {
+        "id": "com_460ddc2a3fc2",
+        "type": "component",
+        "label": "(repository level)",
+        "weight": 4.0,
+        "evidenceCount": 4,
+        "evidenceIds": [
+          "ev_94c4db4259fd",
+          "ev_98abaf49b2e8",
+          "ev_a1ba9f916f49",
+          "ev_8b5ae509dda4"
+        ],
+        "meta": {
+          "repository": "raspberrypi/libpisp"
+        }
+      },
+      {
         "id": "com_f60044137ab3",
         "type": "component",
         "label": "platformdata",
@@ -1892,21 +1910,6 @@
         ],
         "meta": {
           "repository": "intel/ipu6-camera-hal"
-        }
-      },
-      {
-        "id": "com_460ddc2a3fc2",
-        "type": "component",
-        "label": "(repository level)",
-        "weight": 3.0,
-        "evidenceCount": 3,
-        "evidenceIds": [
-          "ev_94c4db4259fd",
-          "ev_98abaf49b2e8",
-          "ev_a1ba9f916f49"
-        ],
-        "meta": {
-          "repository": "raspberrypi/libpisp"
         }
       },
       {
@@ -2207,8 +2210,8 @@
         "id": "tec_7082c50ec651",
         "type": "technology",
         "label": "isp",
-        "weight": 1455.0,
-        "evidenceCount": 271,
+        "weight": 1458.0,
+        "evidenceCount": 272,
         "evidenceIds": [
           "ev_1950c340a8e9",
           "ev_3d9223cbcb1e",
@@ -2457,8 +2460,8 @@
         "id": "tec_e73eb10d40b8",
         "type": "technology",
         "label": "performance",
-        "weight": 150.8,
-        "evidenceCount": 46,
+        "weight": 153.4,
+        "evidenceCount": 47,
         "evidenceIds": [
           "ev_10be601cc844",
           "ev_38ffda84c456",
@@ -2507,8 +2510,8 @@
         "id": "tec_3c8c51a0ac35",
         "type": "technology",
         "label": "memory-buffer",
-        "weight": 132.0,
-        "evidenceCount": 35,
+        "weight": 135.0,
+        "evidenceCount": 36,
         "evidenceIds": [
           "ev_51e2602ab776",
           "ev_320b0c7e9dab",
@@ -2544,7 +2547,8 @@
           "ev_c72f89c3d3b4",
           "ev_6554df3bab2c",
           "ev_f5517e88c0d0",
-          "ev_1167668d44b7"
+          "ev_1167668d44b7",
+          "ev_8b5ae509dda4"
         ],
         "meta": {}
       },
@@ -2879,8 +2883,8 @@
         "id": "pro_c00f61703122",
         "type": "problem",
         "label": "timing",
-        "weight": 227.2,
-        "evidenceCount": 69,
+        "weight": 230.4,
+        "evidenceCount": 70,
         "evidenceIds": [
           "ev_384c3730687c",
           "ev_ca9100d095bd",
@@ -6823,8 +6827,8 @@
         "source": "org_0a28693c6218",
         "target": "rep_e9e93b429bd2",
         "type": "owns",
-        "weight": 19.0,
-        "evidenceCount": 19
+        "weight": 20.0,
+        "evidenceCount": 20
       },
       {
         "source": "rep_e9e93b429bd2",
@@ -6942,8 +6946,8 @@
         "source": "rep_e9e93b429bd2",
         "target": "com_460ddc2a3fc2",
         "type": "contains",
-        "weight": 3.0,
-        "evidenceCount": 3
+        "weight": 4.0,
+        "evidenceCount": 4
       },
       {
         "source": "com_460ddc2a3fc2",
@@ -6963,8 +6967,8 @@
         "source": "com_460ddc2a3fc2",
         "target": "tec_7082c50ec651",
         "type": "implements",
-        "weight": 3.0,
-        "evidenceCount": 1
+        "weight": 6.0,
+        "evidenceCount": 2
       },
       {
         "source": "com_460ddc2a3fc2",
@@ -7013,6 +7017,27 @@
         "target": "pro_3cfb6c512875",
         "type": "reports",
         "weight": 2.4,
+        "evidenceCount": 1
+      },
+      {
+        "source": "com_460ddc2a3fc2",
+        "target": "tec_3c8c51a0ac35",
+        "type": "implements",
+        "weight": 3.0,
+        "evidenceCount": 1
+      },
+      {
+        "source": "com_460ddc2a3fc2",
+        "target": "tec_e73eb10d40b8",
+        "type": "implements",
+        "weight": 2.6,
+        "evidenceCount": 1
+      },
+      {
+        "source": "com_460ddc2a3fc2",
+        "target": "pro_c00f61703122",
+        "type": "reports",
+        "weight": 3.2,
         "evidenceCount": 1
       },
       {
@@ -8181,8 +8206,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 271,
-      "weight": 1455.0,
+      "evidenceCount": 272,
+      "weight": 1458.0,
       "crossRepository": true,
       "technologyLabel": "ISP 처리",
       "problemLabels": [
@@ -8555,7 +8580,8 @@
       "technology": "performance",
       "repositories": [
         "intel/ipu6-camera-hal",
-        "raspberrypi/libcamera"
+        "raspberrypi/libcamera",
+        "raspberrypi/libpisp"
       ],
       "problems": [
         "correctness",
@@ -8571,8 +8597,8 @@
         "state-machine",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 46,
-      "weight": 150.8,
+      "evidenceCount": 47,
+      "weight": 153.4,
       "crossRepository": true,
       "technologyLabel": "카메라 성능",
       "problemLabels": [
@@ -8632,8 +8658,8 @@
         "scheduling-mechanism",
         "synchronization-mechanism"
       ],
-      "evidenceCount": 35,
-      "weight": 132.0,
+      "evidenceCount": 36,
+      "weight": 135.0,
       "crossRepository": true,
       "technologyLabel": "Buffer 및 메모리 관리",
       "problemLabels": [

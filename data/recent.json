@@ -2,6 +2,90 @@
   "changedCandidates": [],
   "recentEvidence": [
     {
+      "id": "ev_8b5ae509dda4",
+      "org": "raspberrypi",
+      "repo": "libpisp",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #87",
+      "title": "pispconvert: SEGMENT event is not forwarded after a flushing seek, so playback stalls",
+      "snippet": "nt is not forwarded after a flushing seek, so playback stalls After a flushing seek, `pispconvert` pushes buffers wi",
+      "url": "https://github.com/raspberrypi/libpisp/issues/87",
+      "observed_at": "2026-12-25T13:52:23Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "ot data flow before segment event ``` ### Cause `gst_pisp_convert_sink_event()` stores the SEGMENT in `pending_s"
+        },
+        {
+          "kind": "domain",
+          "term": "dmabuf",
+          "family": "memory-buffer",
+          "weight": 3.0,
+          "context": "demux ! h265parse ! v4l2slh265dec ! video/x-raw(memory:DMABuf) ! \" \"pispconvert ! video/x-raw(memory:DMABuf),forma"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "the sink in each second after the seek. The clip is 60 fps, so it should settle at 60: | Second after the seek |"
+        },
+        {
+          "kind": "problem",
+          "term": "stall",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "nt is not forwarded after a flushing seek, so playback stalls After a flushing seek, `pispconvert` pushes buffers wi"
+        },
+        {
+          "kind": "evaluation",
+          "term": "reproduc",
+          "family": "experiment",
+          "weight": 3.0,
+          "context": "old segment downstream, so the pads have none. ### To reproduce - Raspberry Pi Compute Module 5, 64-bit, kernel 6.18."
+        }
+      ],
+      "repository": "raspberrypi/libpisp",
+      "kindLabel": "Issue",
+      "location": "raspberrypi/libpisp / Issue #87",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "dmabuf",
+            "fps"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "stall"
+          ]
+        },
+        {
+          "kind": "evaluation",
+          "label": "평가",
+          "terms": [
+            "reproduc"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ev_318dd6418b90",
       "org": "intel",
       "repo": "ipu6-camera-hal",
@@ -5300,121 +5384,13 @@
           ]
         }
       ]
-    },
-    {
-      "id": "ev_94ed456b1fcc",
-      "org": "raspberrypi",
-      "repo": "libcamera",
-      "kind": "code",
-      "path": "src/ipa/rkisp1/algorithms/agc.cpp",
-      "symbol": "Agc::process",
-      "symbol_kind": "function",
-      "line_start": 343,
-      "line_end": 395,
-      "commit_sha": null,
-      "ref": null,
-      "title": "function Agc::process",
-      "snippet": "\\brief Process RkISP1 statistics, and run AGC operations \\param[in] context The shared IPA context \\param[in] frame The frame context sequence number \\param[in] frameContext The current frame context \\param[in] stats The RKISP1 statistics and ISP results \\param[out] metadata Metadata for the frame, to be filled by the…",
-      "url": "https://github.com/raspberrypi/libcamera/blob/9fe1678b8ad5fbae875942b55b58ade23014194c/src/ipa/rkisp1/algorithms/agc.cpp#L343-L395",
-      "observed_at": "2026-09-21T11:04:37+02:00",
-      "first_seen_commit": "974102049a41029ef2151931db1e24113ca5fe3f",
-      "first_seen_at": "2026-09-21T11:04:37+02:00",
-      "signals": [
-        {
-          "kind": "domain",
-          "term": "agc",
-          "family": "3a",
-          "weight": 3.2,
-          "context": "\\brief Process RkISP1 statistics, and run AGC operations"
-        },
-        {
-          "kind": "domain",
-          "term": "ipa",
-          "family": "isp",
-          "weight": 3.0,
-          "context": ", and run AGC operations \\param[in] context The shared IPA context \\param[in] frame The frame context sequence nu"
-        },
-        {
-          "kind": "domain",
-          "term": "isp",
-          "family": "isp",
-          "weight": 3.0,
-          "context": "ame context \\param[in] stats The RKISP1 statistics and ISP results \\param[out] metadata Metadata for the frame, t"
-        },
-        {
-          "kind": "domain",
-          "term": "hdr",
-          "family": "computational-photography",
-          "weight": 3.4,
-          "context": "ains that shall not be * reported to the user when HDR is implemented. */ .gain = frameContext.sensor."
-        },
-        {
-          "kind": "domain",
-          "term": "metering",
-          "family": "3a",
-          "weight": 3.2,
-          "context": "meteringModes_.at(frameContext.agc.meteringMode),"
-        },
-        {
-          "kind": "mechanism",
-          "term": "sequence number",
-          "family": "synchronization-mechanism",
-          "weight": 4.2,
-          "context": "shared IPA context \\param[in] frame The frame context sequence number \\param[in] frameContext The current frame context \\par"
-        },
-        {
-          "kind": "effect",
-          "term": "guarantee",
-          "family": "guarantee",
-          "weight": 3.0,
-          "context": "t a hard * requirement for stability of the AGC (the guarantee we need in * automatic mode is a perfect match betwe"
-        },
-        {
-          "kind": "effect",
-          "term": "lower",
-          "family": "reduction",
-          "weight": 2.6,
-          "context": "text.agc.meteringMode), }, .yHist = { /* The lower 4 bits are fractional and meant to be discarded. */"
-        }
-      ],
-      "repository": "raspberrypi/libcamera",
-      "kindLabel": "Source Code",
-      "location": "raspberrypi/libcamera / src/ipa/rkisp1/algorithms/agc.cpp / Agc::process / L343-L395",
-      "signalSummary": [
-        {
-          "kind": "domain",
-          "label": "기술 영역",
-          "terms": [
-            "agc",
-            "ipa",
-            "isp",
-            "hdr",
-            "metering"
-          ]
-        },
-        {
-          "kind": "mechanism",
-          "label": "메커니즘",
-          "terms": [
-            "sequence number"
-          ]
-        },
-        {
-          "kind": "effect",
-          "label": "효과",
-          "terms": [
-            "guarantee",
-            "lower"
-          ]
-        }
-      ]
     }
   ],
   "technologyChanges": [
     {
       "technology": "isp",
       "technologyLabel": "ISP 처리",
-      "evidenceCount": 485,
+      "evidenceCount": 486,
       "candidateCount": 8,
       "newCandidates": 0
     },
@@ -5449,14 +5425,14 @@
     {
       "technology": "performance",
       "technologyLabel": "카메라 성능",
-      "evidenceCount": 58,
+      "evidenceCount": 59,
       "candidateCount": 3,
       "newCandidates": 0
     },
     {
       "technology": "memory-buffer",
       "technologyLabel": "Buffer 및 메모리 관리",
-      "evidenceCount": 44,
+      "evidenceCount": 45,
       "candidateCount": 3,
       "newCandidates": 0
     },

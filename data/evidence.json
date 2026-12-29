@@ -36144,13 +36144,97 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ev_8b5ae509dda4",
+      "org": "raspberrypi",
+      "repo": "libpisp",
+      "kind": "issue",
+      "path": null,
+      "symbol": null,
+      "symbol_kind": null,
+      "line_start": null,
+      "line_end": null,
+      "commit_sha": null,
+      "ref": "Issue #87",
+      "title": "pispconvert: SEGMENT event is not forwarded after a flushing seek, so playback stalls",
+      "snippet": "nt is not forwarded after a flushing seek, so playback stalls After a flushing seek, `pispconvert` pushes buffers wi",
+      "url": "https://github.com/raspberrypi/libpisp/issues/87",
+      "observed_at": "2026-12-25T13:52:23Z",
+      "first_seen_commit": null,
+      "first_seen_at": null,
+      "signals": [
+        {
+          "kind": "domain",
+          "term": "pisp",
+          "family": "isp",
+          "weight": 3.0,
+          "context": "ot data flow before segment event ``` ### Cause `gst_pisp_convert_sink_event()` stores the SEGMENT in `pending_s"
+        },
+        {
+          "kind": "domain",
+          "term": "dmabuf",
+          "family": "memory-buffer",
+          "weight": 3.0,
+          "context": "demux ! h265parse ! v4l2slh265dec ! video/x-raw(memory:DMABuf) ! \" \"pispconvert ! video/x-raw(memory:DMABuf),forma"
+        },
+        {
+          "kind": "domain",
+          "term": "fps",
+          "family": "performance",
+          "weight": 2.6,
+          "context": "the sink in each second after the seek. The clip is 60 fps, so it should settle at 60: | Second after the seek |"
+        },
+        {
+          "kind": "problem",
+          "term": "stall",
+          "family": "timing",
+          "weight": 3.2,
+          "context": "nt is not forwarded after a flushing seek, so playback stalls After a flushing seek, `pispconvert` pushes buffers wi"
+        },
+        {
+          "kind": "evaluation",
+          "term": "reproduc",
+          "family": "experiment",
+          "weight": 3.0,
+          "context": "old segment downstream, so the pads have none. ### To reproduce - Raspberry Pi Compute Module 5, 64-bit, kernel 6.18."
+        }
+      ],
+      "repository": "raspberrypi/libpisp",
+      "kindLabel": "Issue",
+      "location": "raspberrypi/libpisp / Issue #87",
+      "signalSummary": [
+        {
+          "kind": "domain",
+          "label": "기술 영역",
+          "terms": [
+            "pisp",
+            "dmabuf",
+            "fps"
+          ]
+        },
+        {
+          "kind": "problem",
+          "label": "문제",
+          "terms": [
+            "stall"
+          ]
+        },
+        {
+          "kind": "evaluation",
+          "label": "평가",
+          "terms": [
+            "reproduc"
+          ]
+        }
+      ]
     }
   ],
   "counts": {
-    "total": 490,
+    "total": 491,
     "byKind": {
       "code": 336,
-      "issue": 39,
+      "issue": 40,
       "commit": 78,
       "pull_request": 15,
       "doc": 18,
@@ -36160,7 +36244,7 @@
     "byRepository": {
       "intel/ipu6-camera-hal": 66,
       "raspberrypi/libcamera": 405,
-      "raspberrypi/libpisp": 19
+      "raspberrypi/libpisp": 20
     }
   }
 }

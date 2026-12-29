@@ -23,19 +23,21 @@
           "scanMode": "incremental",
           "headSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
           "lastScannedSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
-          "lastScanTime": "2026-12-21T23:59:37.620915+00:00",
+          "lastScanTime": "2026-12-29T01:26:44.784740+00:00",
           "filesScanned": 0,
-          "evidenceCount": 19,
+          "evidenceCount": 20,
           "candidateCount": 0,
           "topics": [
             "camera-driver",
             "isp",
-            "memory-buffer"
+            "memory-buffer",
+            "performance"
           ],
           "topicLabels": [
             "Camera Driver 계층",
             "ISP 처리",
-            "Buffer 및 메모리 관리"
+            "Buffer 및 메모리 관리",
+            "카메라 성능"
           ]
         },
         {
@@ -45,7 +47,7 @@
           "scanMode": "incremental",
           "headSha": "670581c2f85fed5b4596bc19275748a7b8316579",
           "lastScannedSha": "670581c2f85fed5b4596bc19275748a7b8316579",
-          "lastScanTime": "2026-12-21T23:59:32.951640+00:00",
+          "lastScanTime": "2026-12-29T01:26:40.320632+00:00",
           "filesScanned": 0,
           "evidenceCount": 405,
           "candidateCount": 0,
@@ -95,7 +97,7 @@
       "scanMode": "incremental",
       "headSha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "lastScannedSha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "lastScanTime": "2026-12-21T23:59:13.001830+00:00",
+      "lastScanTime": "2026-12-29T01:26:24.222205+00:00",
       "filesScanned": 0,
       "evidenceCount": 66,
       "candidateCount": 0,
@@ -131,7 +133,7 @@
       ],
       "notes": "Raspberry Pi downstream of the libcamera framework.",
       "description": "",
-      "stars": 495,
+      "stars": 496,
       "language": "C++",
       "defaultBranch": "main",
       "analysisBranch": "HEAD",
@@ -142,7 +144,7 @@
       "scanMode": "incremental",
       "headSha": "670581c2f85fed5b4596bc19275748a7b8316579",
       "lastScannedSha": "670581c2f85fed5b4596bc19275748a7b8316579",
-      "lastScanTime": "2026-12-21T23:59:32.951640+00:00",
+      "lastScanTime": "2026-12-29T01:26:40.320632+00:00",
       "filesScanned": 0,
       "evidenceCount": 405,
       "candidateCount": 0,
@@ -188,19 +190,21 @@
       "scanMode": "incremental",
       "headSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
       "lastScannedSha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
-      "lastScanTime": "2026-12-21T23:59:37.620915+00:00",
+      "lastScanTime": "2026-12-29T01:26:44.784740+00:00",
       "filesScanned": 0,
-      "evidenceCount": 19,
+      "evidenceCount": 20,
       "candidateCount": 0,
       "topics": [
         "camera-driver",
         "isp",
-        "memory-buffer"
+        "memory-buffer",
+        "performance"
       ],
       "topicLabels": [
         "Camera Driver 계층",
         "ISP 처리",
-        "Buffer 및 메모리 관리"
+        "Buffer 및 메모리 관리",
+        "카메라 성능"
       ]
     }
   ],

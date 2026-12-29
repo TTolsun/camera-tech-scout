@@ -337,7 +337,7 @@
     "type": "repository",
     "id": "raspberrypi/libpisp",
     "title": "raspberrypi/libpisp",
-    "body": " Camera Driver 계층 ISP 처리 Buffer 및 메모리 관리",
+    "body": " Camera Driver 계층 ISP 처리 Buffer 및 메모리 관리 카메라 성능",
     "url": "/repositories/#raspberrypi--libpisp"
   }
 ]

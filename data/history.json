@@ -1,8 +1,8 @@
 {
   "runs": [
     {
-      "id": "run_20261221T235904Z",
-      "started_at": "2026-12-21T23:59:04.012785+00:00",
+      "id": "run_20261229T012615Z",
+      "started_at": "2026-12-29T01:26:15.422963+00:00",
       "finished_at": null,
       "mode": "live",
       "repositories": 0,
@@ -10,6 +10,43 @@
       "candidates": 0,
       "rejected": 0,
       "notes": null
+    },
+    {
+      "id": "run_20261221T235904Z",
+      "started_at": "2026-12-21T23:59:04.012785+00:00",
+      "finished_at": "2026-12-21T23:59:38.464461+00:00",
+      "mode": "live",
+      "repositories": 3,
+      "evidence": 490,
+      "candidates": 40,
+      "rejected": 2,
+      "notes": {
+        "mode": "live",
+        "warnings": [],
+        "engine": {
+          "enabled": true,
+          "reachable": false,
+          "runner": "hermes",
+          "scoutModel": "qwen",
+          "criticModel": "qwen",
+          "scoutTemperature": 0.3,
+          "criticTemperature": 0.0,
+          "baseUrl": "http://localhost:8000/v1",
+          "candidatesEnriched": 0,
+          "objectionsAdded": 0,
+          "claimsAccepted": 0,
+          "claimsDiscarded": 0,
+          "claimsOffLanguage": 0,
+          "failures": [
+            "endpoint probe failed: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/models (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+          ],
+          "note": "LLM은 증거를 새로 만들 수 없습니다. evidence id를 인용하지 않은 문장은 버립니다. Scout과 Critic은 같은 모델을 쓰지만 system prompt와 temperature가 다릅니다.",
+          "scoutEngine": "llm",
+          "criticEngine": "rules",
+          "skipped": true,
+          "skipReason": "엔드포인트에 접속할 수 없어 규칙 기반 결과를 그대로 유지했습니다."
+        }
+      }
     },
     {
       "id": "run_20261215T133915Z",
@@ -556,12 +593,12 @@
     }
   ],
   "currentRun": {
-    "id": "run_20261221T235904Z",
+    "id": "run_20261229T012615Z",
     "mode": "live",
-    "startedAt": "2026-12-21T23:59:04.003579+00:00",
+    "startedAt": "2026-12-29T01:26:15.414396+00:00",
     "dryRun": false,
     "repositories": 3,
-    "evidence": 490,
+    "evidence": 491,
     "candidates": 40,
     "rejected": 5,
     "engine": {
@@ -597,7 +634,7 @@
       "default_branch": "HEAD",
       "head_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
       "last_scanned_sha": "7ccab62d133e053c8628f3591b636a761f06c956",
-      "last_scan_time": "2026-12-21T23:59:13.001830+00:00",
+      "last_scan_time": "2026-12-29T01:26:24.222205+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -627,7 +664,7 @@
       "default_branch": "HEAD",
       "head_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
       "last_scanned_sha": "670581c2f85fed5b4596bc19275748a7b8316579",
-      "last_scan_time": "2026-12-21T23:59:32.951640+00:00",
+      "last_scan_time": "2026-12-29T01:26:40.320632+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
@@ -645,7 +682,7 @@
         "debug-profiling"
       ],
       "description": "",
-      "stars": 495,
+      "stars": 496,
       "language": "C++",
       "pushed_at": "2026-12-07T10:41:57Z"
     },
@@ -657,17 +694,18 @@
       "default_branch": "HEAD",
       "head_sha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
       "last_scanned_sha": "db67f6c399fee7ac1a3f4c1ac5c1878dfc8da153",
-      "last_scan_time": "2026-12-21T23:59:37.620915+00:00",
+      "last_scan_time": "2026-12-29T01:26:44.784740+00:00",
       "scan_mode": "incremental",
       "status": "partial",
       "status_detail": "HEAD가 이전 스캔과 동일하여 새로 수집한 파일이 없습니다. / incremental file scan over 0 changed paths",
       "files_scanned": 0,
-      "evidence_count": 19,
+      "evidence_count": 20,
       "candidate_count": 0,
       "topics": [
         "camera-driver",
         "isp",
-        "memory-buffer"
+        "memory-buffer",
+        "performance"
       ],
       "description": "",
       "stars": 16,
